@@ -27,8 +27,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 800,
-      "sha256": "da1398bacd3c55d88268209513afa7ff5066ece873b340b21741342571b1bd9a"
+      "bytes": 840,
+      "sha256": "0d2937bbcf69354ab174d337e7c05b7543dd82e756324a0e0964d323f904c8b6"
     },
     {
       "path": "CITATION.cff",
@@ -37,13 +37,13 @@
     },
     {
       "path": "COMPETITION_SUBMISSION_CHECKLIST.md",
-      "bytes": 2359,
-      "sha256": "9005e64e2ab77099ac48342e38fc6a709c4d88757fb59275d8d24196c9c3b1b9"
+      "bytes": 2398,
+      "sha256": "712363082d89c7e6fe0d0549368caf03d1abfc378d6e297b346dc875992b9f6d"
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 561,
-      "sha256": "d0fd03683cc7a55b9f448f3000e650283c0dca1d5c7a49b674c383eea028e633"
+      "bytes": 594,
+      "sha256": "4f43e47d359418f6af831788836e3a15263b5bd2f57c7c635667eec2bec4d536"
     },
     {
       "path": "DATASET_AND_RESOURCE_GUIDE.md",
@@ -52,13 +52,13 @@
     },
     {
       "path": "GITHUB_PUBLICATION_GUIDE.md",
-      "bytes": 3932,
-      "sha256": "637276dbb23d1af11878083a7abe172fc455463905a0ba757cecdab7a801dbc0"
+      "bytes": 3929,
+      "sha256": "95058212297ac512e25fa94207b4f16be9d005bbb6634ac61609438a73837c5f"
     },
     {
       "path": "INSTALLATION.md",
-      "bytes": 4106,
-      "sha256": "7680d68e8cc87f9e9e4c2a27c526a93f3f2e98136848421de82bca496ddf05e7"
+      "bytes": 4144,
+      "sha256": "b0fa0027b098634696edb99cd351bcf139cc408fb89e53479720916a5cf49e03"
     },
     {
       "path": "Install-TruthGuardian.ps1",
@@ -66,9 +66,14 @@
       "sha256": "1a7f6f328d1ada9d618ce56cc50790a73b43100db009f96b40db6613d8603018"
     },
     {
+      "path": "LICENSE",
+      "bytes": 1260,
+      "sha256": "cc46634d61d7aecbaacc9ddea5cef2490982d2950c1a85912948c2dc4191689e"
+    },
+    {
       "path": "LICENSE_DECISION_REPORT.md",
-      "bytes": 1566,
-      "sha256": "90cf046e3d6c0733ff7b6af3b097e24b286c746ef418aed0174ff13a88f096c1"
+      "bytes": 2021,
+      "sha256": "cbf0f55f21e5b2548e66b273f4274c2243dd5b5d8313145e4051feef8b64b661"
     },
     {
       "path": "MODEL_CARD.md",
@@ -87,8 +92,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9744,
-      "sha256": "601ed3d1a28d9768d7ec922caa36f7114ef39aca7abfad09792d37e6e4446896"
+      "bytes": 9800,
+      "sha256": "a005d523c34b921c7faf66b017d5f2b5905bf032b43d4d2648ab20c6ffbc375f"
     },
     {
       "path": "RELEASE_ACCEPTANCE.md",
@@ -97,8 +102,8 @@
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 1248,
-      "sha256": "cc5d6bd497967a0c3b014d01bde9d42e816a76a0df16fd1d3b0577104682a66a"
+      "bytes": 1275,
+      "sha256": "0f6d9357be66cf7b3e72f1f10123c79e3b3595783a63302dc0ee027afb393032"
     },
     {
       "path": "REPRODUCIBILITY.md",
@@ -107,8 +112,8 @@
     },
     {
       "path": "RESOURCE_LICENSE_MATRIX.csv",
-      "bytes": 72866,
-      "sha256": "45463d27addaae86cab72c9196c5c4acf6e0957b2b0f2933ea80a38b3f8b9fee"
+      "bytes": 72763,
+      "sha256": "77346aeedce496c8368482075e46a623933c6eb3a241d8ed6e1909e854a529ae"
     },
     {
       "path": "RUNTIME_ARTIFACT_MANIFEST.json",
@@ -117,8 +122,8 @@
     },
     {
       "path": "RUNTIME_ASSET_ACQUISITION.md",
-      "bytes": 3139,
-      "sha256": "a352138a2f7748b7a512b31dc11b77f17ff4be5197de70a16d301f9137999705"
+      "bytes": 3193,
+      "sha256": "06f56e33f7d76997209b328c9226ecd4114df16a99a30c3d123ec4541a3b033a"
     },
     {
       "path": "SECURITY.md",
@@ -132,13 +137,13 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 3155,
-      "sha256": "dcc3b286900b6b1c631d7880b42e720858c30c0049477105ba0c6e700a976c0c"
+      "bytes": 3224,
+      "sha256": "dbc67aa2ca9c6a30e7a323967a683a05c9b90acc0e50d9fe509943a5d624586d"
     },
     {
       "path": "TROUBLESHOOTING.md",
-      "bytes": 2804,
-      "sha256": "12441944ca4f83b0efb99cb98d8c7b06955dae644f10f107ec3bcd3addb48172"
+      "bytes": 2851,
+      "sha256": "67563b47a6dc752b41dd7b00f3c389ac971be8ea44aca06b17f3ff925ea0fc70"
     },
     {
       "path": "Truth-Guardian-Frontend/.env.example",
@@ -327,13 +332,13 @@
     },
     {
       "path": "USER_GUIDE.md",
-      "bytes": 2254,
-      "sha256": "079a269d3ed997c6b4a8c14531973fd938e4fd67b6515142c8defc0d02848944"
+      "bytes": 2310,
+      "sha256": "74aae06eed863bc468afa8e57f3e89c38fb763245422c10bc22f8904b3938507"
     },
     {
       "path": "VERIFICATION.md",
-      "bytes": 1401,
-      "sha256": "b722922f893229ff1706e1cb0a35377b5562c97808b450039cacfb5db365db0d"
+      "bytes": 1449,
+      "sha256": "e38354dc8763b0cc6b68fe47d5b21f1a3a2def1fc5905bfa49808bfe1412d664"
     },
     {
       "path": "VERSION.json",

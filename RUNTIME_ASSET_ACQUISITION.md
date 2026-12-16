@@ -13,4 +13,4 @@ Run `python -I release_tools/assets.py --source '<approved assets>'` with the re
 
 ## Branded distribution note
 
-Version 1.0.1-competition preserves the frozen scientific release while adding approved K12 branding. Installation and runtime requirements above remain unchanged. See README.md and LICENSE_DECISION_REPORT.md. Public rights and owner review remain unresolved.
+Version 1.0.1-competition preserves the frozen scientific release while adding approved K12 branding. Installation and runtime requirements above remain unchanged. See README.md and LICENSE_DECISION_REPORT.md. The project uses an All Rights Reserved policy. Third-party redistribution rights remain subject to separate clearance.

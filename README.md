@@ -8,7 +8,7 @@
 
 AI answers can sound credible while contradicting or going beyond their supplied sources. Truth Guardian helps a reviewer inspect that gap: provide a question, answer and reference text to obtain an evidence-relative decision, an uncalibrated fusion score, suspect spans and provisional claim/evidence relationships. It does not generate corrected answers, retrieve the open web or certify factual truth.
 
-> Publication candidate for owner review. No project-wide open-source license has been selected. Exact owner-supplied model artifacts are required; this archive alone cannot perform inference. See [license decisions](LICENSE_DECISION_REPORT.md) and [resource setup](RUNTIME_ASSET_ACQUISITION.md).
+> Publication candidate for owner review. Original team-authored materials are All Rights Reserved. See [LICENSE](LICENSE). Exact owner-supplied model artifacts are required; this archive alone cannot perform inference. See [license decisions](LICENSE_DECISION_REPORT.md) and [resource setup](RUNTIME_ASSET_ACQUISITION.md).
 
 ## See the application
 
@@ -110,4 +110,4 @@ Repository: https://github.com/FarbodMirkazemi/Truth-Guardian
 
 ## Scope, security and rights
 
-Historical exposure, uncalibrated scores, extraction/evidence omissions, rare-case/domain uncertainty, window limits, device precision and native memory failures remain limitations. The local controls are not an unlimited adversarial sandbox. Do not use this evidence as safety-critical validation. Public redistribution clearance, participant/IP consent and competition administration remain unresolved owner decisions. [Third-party notices](THIRD_PARTY_NOTICES.md), [resource matrix](RESOURCE_LICENSE_MATRIX.csv), [security](SECURITY.md), [changelog](CHANGELOG.md).
+Historical exposure, uncalibrated scores, extraction/evidence omissions, rare-case/domain uncertainty, window limits, device precision and native memory failures remain limitations. The local controls are not an unlimited adversarial sandbox. Do not use this evidence as safety-critical validation. The team has selected an All Rights Reserved policy. Third-party redistribution clearance and competition administration remain separate requirements. [Third-party notices](THIRD_PARTY_NOTICES.md), [resource matrix](RESOURCE_LICENSE_MATRIX.csv), [security](SECURITY.md), [changelog](CHANGELOG.md).

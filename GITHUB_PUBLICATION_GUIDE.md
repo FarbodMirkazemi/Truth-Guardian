@@ -2,7 +2,7 @@
 
 Use Truth-Guardian-GitHub-Ready-v1.0.1-competition.zip (the separately delivered owner archive). It contains files directly at the archive root, without original Git history. Do not upload the research workspace. The original Git database contains about 6.04 GiB of loose objects and internal history; it is not cleared for public publication. Nine historical temporary Git objects were observed and preserved, not deleted.
 
-Before public publication: approve project licensing, contributor consent and included content rights. A private review repository is an option, but private hosting does not create redistribution permission. The archive excludes weights/raw data; authorized exact runtime imports remain necessary. No LICENSE file was selected on your behalf. Confirm permissions before attaching any model/data assets to a Release.
+Before public publication: confirm contributor agreement to the selected All Rights Reserved policy and clear included content rights. A private review repository is an option, but private hosting does not create redistribution permission. The archive excludes weights/raw data; authorized exact runtime imports remain necessary. The selected project policy is documented in LICENSE. Confirm permissions before attaching any model/data assets to a Release.
 
 The following are owner commands only; they were not executed here. Extract to a new directory, inspect it and run scripts/validate_repository.py before initializing Git. Never run these in the original research root.
 

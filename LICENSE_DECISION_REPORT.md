@@ -1,9 +1,65 @@
-# Owner license decision required
+# Project Licensing Decision
 
-No owner-approved project-wide public license was found. No LICENSE file is fabricated or selected. Source is staged for owner review; preparation does not grant third parties open-source rights. Confirm contributor ownership/consent and third-party compatibility before publishing.
+## Selected policy
 
-Options for owner review: a permissive source license (for example MIT or BSD-3-Clause), an explicit patent-grant option such as Apache-2.0, a compatible copyleft license, or retaining restricted/all-rights-reserved distribution with explicit competition permissions. These differ in patent, notice and reciprocal obligations. No option automatically licenses model weights, datasets, fonts or third-party source. Obtain appropriate advice/permissions for the intended use.
+All Rights Reserved.
 
-The matrix separates local use, competition use, source publication, model/data redistribution and commercial use. Public model-card availability is not blanket rights clearance. Project-trained derivatives, underlying RAGTruth source content and Peacock fixture text remain outside the public archive. Segoe UI wordmark is supplied only as approved raster/vector artwork, not proprietary font files. Inter's OFL and authentic dependency notices are retained. External submission/publication requires owner clearance; no automatic approval is implied.
+Decision date: 2026-12-16.
 
-Primary license-selection reference: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository . This report selects no license.
+The selected policy applies to original project materials
+owned by the Truth Guardian team.
+
+## Project contributors
+
+- Seyed Farbod Mirkazemi
+- Atiye Pourelm Langroudi
+- Niusha Adib Basmenj
+
+## Permitted access
+
+Published materials may be accessed, inspected and evaluated
+for academic review, research assessment and competition judging,
+subject to LICENSE, applicable law and GitHub's Terms of Service.
+
+## Ownership and restrictions
+
+Publication does not transfer ownership or grant a general
+open-source license.
+
+Modification, redistribution, republication, sublicensing,
+commercial exploitation and derivative works require prior
+written permission from the relevant rights holders, except
+where independently permitted by applicable law or other licenses.
+
+## Third-party materials
+
+Third-party software, libraries, datasets, pretrained models,
+fonts and external resources retain their original licenses
+and ownership conditions.
+
+The selected project policy does not grant redistribution
+rights over third-party materials.
+
+Project-trained model derivatives, underlying RAGTruth source
+content and Peacock fixture text remain excluded from public
+distribution pending applicable rights clearance.
+
+Approved artwork is distributed without proprietary font files.
+Inter's OFL and authentic dependency notices remain preserved.
+
+See THIRD_PARTY_NOTICES.md and RESOURCE_LICENSE_MATRIX.csv.
+
+## Publication conditions
+
+- Contributor agreement to the selected policy: CONFIRMED by all three team members on 2026-12-16.
+- Confirm rights for all included third-party materials.
+- Do not publish restricted model or dataset artifacts.
+- Preserve all applicable third-party notices.
+- Confirm competition submission requirements.
+
+## Future licensing
+
+The relevant rights holders may authorize additional uses
+or adopt a different licensing policy in the future.
+
+The authoritative project-specific terms are in LICENSE.
