@@ -82,8 +82,8 @@
     },
     {
       "path": "PROPOSED_TAG_MESSAGE.txt",
-      "bytes": 446,
-      "sha256": "2a3a1c9603ded952f0cecd54246510cc0ff6c9ce77f417676ea42e516771544b"
+      "bytes": 563,
+      "sha256": "a32bfcebc617c2731d1849d64a069e6d90807d2868d9abbbf5befb980dd21018"
     },
     {
       "path": "QUICK_START.md",
@@ -102,8 +102,8 @@
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 1275,
-      "sha256": "0f6d9357be66cf7b3e72f1f10123c79e3b3595783a63302dc0ee027afb393032"
+      "bytes": 2868,
+      "sha256": "1fc09d2a25ea96e075b4bdc3fd1ea41fbe2f876890606e8d2e30218c95b7f23d"
     },
     {
       "path": "REPRODUCIBILITY.md",

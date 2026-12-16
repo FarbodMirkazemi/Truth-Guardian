@@ -1,7 +1,86 @@
-# Truth Guardian v1.0.1-competition — proposed release
+# Truth Guardian v1.0.1-competition
 
-Owner-review candidate; not tagged, pushed, published or submitted. Integrates the approved K12 logo, favicon/app icons and portable wordmark into the existing frontend; preserves all scientific code, weights, policies and API semantics. Adds a clean source distribution, external artifact setup, scientific report/supplement, editable visualization sources, local checks and owner publication instructions.
+Official competition source release for iWISE 2026 AI Challenge 4.
 
-Frozen model: equal-weight Lettuce Large/Clean Hybrid; threshold 0.502388896556772, >=, existing raw clipping, no added calibration. Historical common-Test n=2,672 remains exposure affected; scores are not probabilities; human validation was not performed. Independent generalization is unestablished. CPU/CUDA exact reference outputs were verified on the prepared Windows system.
+Truth Guardian is an evidence-relative hallucination detection system
+using specialized encoders, natural language inference, and score fusion.
 
-Requires exact owner-authorized external model/example assets and isolated dependencies; installation is online, prepared operation offline. The project uses an All Rights Reserved policy. Third-party redistribution rights and competition administration remain separate requirements. Presentation phases are postponed. This is a branding/distribution release, not a new scientific model. v1.0.0-competition remains unchanged.
+## Release Highlights
+
+- Approved K12 visual identity, application icons, and portable wordmarks.
+- Integrated Next.js frontend and FastAPI inference backend.
+- Frozen equal-weight fusion detection model.
+- Scientific report, supplementary documentation, and editable visualizations.
+- Installation, reproducibility, API, and runtime acquisition documentation.
+- Verified source integrity and successful hosted lightweight CI.
+- Public source distribution with documented intellectual property rights.
+
+## Scientific Results
+
+The frozen detection model combines Lettuce Large and Clean Hybrid
+using equal-weight score fusion.
+
+Historical evaluation on 2,672 responses:
+
+| Metric | Result |
+| --- | ---: |
+| Accuracy | 85.63% |
+| Balanced Accuracy | 84.65% |
+| Precision | 78.70% |
+| Recall | 81.30% |
+| F1-score | 80.00% |
+| Macro F1-score | 84.39% |
+| AUROC | 91.80% |
+| Average Precision | 87.73% |
+
+The historical evaluation is exposure affected.
+Independent generalization remains unestablished.
+Detection scores are uncalibrated and must not be interpreted
+as probabilities.
+
+The frozen decision threshold is 0.502388896556772.
+
+## Verification
+
+- Genuine CPU and CUDA inference verified on the prepared Windows system.
+- Exact reference outputs preserved.
+- Hosted lightweight GitHub Actions checks passed.
+- Public source integrity and documentation links verified.
+
+Hosted CI does not execute the full external-model inference pipeline.
+
+## Runtime Requirements
+
+This release distributes source code and scientific documentation.
+It does not include restricted datasets, model weights, or private fixtures.
+
+Full inference requires exact authorized external runtime assets.
+Installation requires online dependency acquisition.
+Prepared runtime operation supports offline execution.
+
+See INSTALLATION.md and RUNTIME_ASSET_ACQUISITION.md for details.
+
+## Project Team
+
+- Seyed Farbod Mirkazemi - Lead AI Developer and Project Integration Lead
+- Atiye Pourelm Langroudi - Data Engineering Specialist
+- Niusha Adib Basmenj - Model Evaluation and UI Developer
+
+## Intellectual Property
+
+Copyright (c) 2026 Truth Guardian project contributors.
+
+Original team-authored materials are All Rights Reserved.
+Third-party resources remain subject to their respective licenses.
+
+See LICENSE and THIRD_PARTY_NOTICES.md.
+
+## Release Scope
+
+This is a branding, engineering, documentation, and source distribution
+release, not a new scientific model.
+
+The original v1.0.0-competition research release remains unchanged.
+
+Competition submission and administrative acceptance are separate
+from publication of this source release.

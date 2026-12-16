@@ -1,7 +1,12 @@
 Truth Guardian v1.0.1-competition
 
-Proposed branding and distribution release; create only after owner approval.
-Approved K12 integration; frozen equal-weight fusion and historical science unchanged.
-Exact external runtime assets required. Historical exposure, no new human validation,
-uncalibrated scores, resource constraints and rights/administrative conditions retained.
-Original v1.0.0-competition tag and research history preserved.
+Official competition source release for iWISE 2026 AI Challenge 4.
+
+Approved K12 visual identity and frontend integration.
+Frozen equal-weight fusion model and scientific results preserved.
+Verified source integrity and successful hosted lightweight CI.
+Original team-authored materials are All Rights Reserved.
+
+Exact authorized external runtime assets are required for full inference.
+Historical evaluation limitations and uncalibrated scores remain documented.
+Original v1.0.0-competition research release remains unchanged.
