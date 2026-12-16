@@ -1,0 +1,11 @@
+{
+  "id": "C06",
+  "title": "Original gold span categories",
+  "category": "datasets",
+  "caption": "14,289 original dataset spans; counts are not response labels.",
+  "sources": "wp1/data/processed/test_clean.parquet",
+  "png": "figures/datasets/C06_original_gold_span_categories.png",
+  "pdf": "figures/datasets/C06_original_gold_span_categories.pdf",
+  "svg": "figures/datasets/C06_original_gold_span_categories.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

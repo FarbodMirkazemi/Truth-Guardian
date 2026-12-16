@@ -1,0 +1,122 @@
+{
+  "T01": {
+    "title": "Frozen response splits",
+    "source": "tables/datasets/frozen_splits.csv",
+    "csv": "tables/T01.csv"
+  },
+  "T02": {
+    "title": "Original corrected WP1 extraction units",
+    "source": "tables/datasets/preprocessing_units.csv",
+    "csv": "tables/T02.csv"
+  },
+  "T03": {
+    "title": "Active logical neural parameter inventory",
+    "source": "tables/models/active_neural_parameters.csv",
+    "csv": "tables/T03.csv"
+  },
+  "T04": {
+    "title": "Completed final training runs",
+    "source": "tables/models/final_training_configurations.csv",
+    "csv": "tables/T04.csv"
+  },
+  "T05": {
+    "title": "Principal historical common-Test comparison",
+    "source": "tables/models/common_test_model_comparison.csv",
+    "csv": "tables/T05.csv"
+  },
+  "T06": {
+    "title": "Final frozen operating point",
+    "source": "tables/experiments/final_metrics.csv",
+    "csv": "tables/T06.csv"
+  },
+  "T07": {
+    "title": "Controlled retrieval diagnostic",
+    "source": "tables/experiments/retrieval_ablation.csv",
+    "csv": "tables/T07.csv"
+  },
+  "T08": {
+    "title": "Paired source-bootstrap F1 intervals",
+    "source": "tables/statistics/original_cluster_intervals.csv",
+    "csv": "tables/T08.csv"
+  },
+  "T09": {
+    "title": "Matched WP4.4\u20134.5 latency campaign",
+    "source": "tables/performance/wp4_4_5_matched_device_benchmark.csv",
+    "csv": "tables/T09.csv"
+  },
+  "T10": {
+    "title": "Source-grouped research roles",
+    "source": "tables/datasets/research_roles.csv",
+    "csv": "tables/T10.csv"
+  },
+  "T11": {
+    "title": "All recorded training runs",
+    "source": "tables/models/all_recorded_training_runs.csv",
+    "csv": "tables/T11.csv"
+  },
+  "T12": {
+    "title": "Input-withholding results",
+    "source": "tables/experiments/input_ablations.csv",
+    "csv": "tables/T12.csv"
+  },
+  "T13": {
+    "title": "AUROC bootstrap intervals",
+    "source": "tables/statistics/original_cluster_intervals.csv",
+    "csv": "tables/T13.csv"
+  },
+  "T14": {
+    "title": "Genuine near-threshold error records",
+    "source": "tables/experiments/threshold_proximity_error_ids.csv",
+    "csv": "tables/T14.csv"
+  },
+  "T15": {
+    "title": "External complete model comparison",
+    "source": "tables/experiments/all_historical_comparisons.csv",
+    "csv": "tables/T15.csv"
+  },
+  "T16": {
+    "title": "Internal Holdout complete model comparison",
+    "source": "tables/experiments/all_historical_comparisons.csv",
+    "csv": "tables/T16.csv"
+  },
+  "T17": {
+    "title": "Test complete model comparison",
+    "source": "tables/experiments/all_historical_comparisons.csv",
+    "csv": "tables/T17.csv"
+  },
+  "T18": {
+    "title": "Val complete model comparison",
+    "source": "tables/experiments/all_historical_comparisons.csv",
+    "csv": "tables/T18.csv"
+  },
+  "T19": {
+    "title": "Encoder architecture comparison",
+    "source": "original sources identified in note",
+    "csv": "tables/T19.csv"
+  },
+  "T20": {
+    "title": "Metric interpretation",
+    "source": "original sources identified in note",
+    "csv": "tables/T20.csv"
+  },
+  "T21": {
+    "title": "Inspected error observations",
+    "source": "original sources identified in note",
+    "csv": "tables/T21.csv"
+  },
+  "T22": {
+    "title": "Engineering verification scopes",
+    "source": "original sources identified in note",
+    "csv": "tables/T22.csv"
+  },
+  "T23": {
+    "title": "Runtime conditions",
+    "source": "original sources identified in note",
+    "csv": "tables/T23.csv"
+  },
+  "T24": {
+    "title": "Dataset roles and label provenance",
+    "source": "original sources identified in note",
+    "csv": "tables/T24.csv"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "C20",
+  "title": "Paired source bootstrap intervals",
+  "category": "statistics",
+  "caption": "95% pointwise percentile intervals; 2,000 replicates, 450 source groups; dots are paired point estimates.",
+  "sources": "wp3_6/comprehensive_evaluation.py",
+  "png": "figures/statistics/C20_paired_source_bootstrap_intervals.png",
+  "pdf": "figures/statistics/C20_paired_source_bootstrap_intervals.pdf",
+  "svg": "figures/statistics/C20_paired_source_bootstrap_intervals.svg",
+  "editable_source": "source/visualization-scripts/refine_dense_figures.py"
+}

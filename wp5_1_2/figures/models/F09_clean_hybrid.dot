@@ -1,0 +1,22 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="Question + references + answer"];
+n1 [label="Three ModernBERT-base detectors\nResponse: partial last 4 layers\nCLS + mean + max -> response head\nToken: full encoder + token head\nMultitask: rank-8 attention LoRA\nResponse and token heads"];
+n2 [label="8 summaries per detector\n3 x 8 = 24 features"];
+n3 [label="Original NLI / response\nand evidence pipeline\n329 features"];
+n4 [label="Typed comparisons\n7 diagnostic features"];
+n5 [label="Concatenate 360 features"];
+n6 [label="Histogram gradient boosting\n100 iterations, max 7 leaves, L2=10"];
+n7 [label="Clean Hybrid component score"];
+n0 -> n1;
+n0 -> n3;
+n0 -> n4;
+n1 -> n2;
+n2 -> n5;
+n3 -> n5;
+n4 -> n5;
+n5 -> n6;
+n6 -> n7;
+}

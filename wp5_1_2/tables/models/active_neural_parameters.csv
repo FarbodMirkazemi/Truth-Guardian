@@ -1,0 +1,7 @@
+model,total_parameters,fitting_trainable_parameters,runtime_optimized_parameters,mode,task,evidence,weights_bytes,base,trainable_parameters
+final_response,149020420,20065538.0,0,partial,response,Actual locally loaded trained model .parameters(),80269224.0,modernbert_base,
+final_token,149020420,149015810.0,0,full,token,Actual locally loaded trained model .parameters(),596096702.0,modernbert_base,
+final_multitask,149831428,817156.0,0,lora,multitask,Actual locally loaded trained model .parameters(),3290914.0,modernbert_base,
+legacy_nli_base,184424451,,0,architecture count,NLI,"Exact architecture instantiated on meta device; .parameters() count, tied tensors counted once. Not a memory measurement.",368877646.0,legacy_nli_base,
+legacy_nli_large,435064835,,0,architecture count,NLI,"Exact architecture instantiated on meta device; .parameters() count, tied tensors counted once. Not a memory measurement.",870182606.0,legacy_nli_large,
+lettuce_large,395833346,0.0,0,external_inference,token,Recorded actual Engine .parameters() count,,,0.0

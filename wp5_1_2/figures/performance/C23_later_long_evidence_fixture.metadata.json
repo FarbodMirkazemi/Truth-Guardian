@@ -1,0 +1,11 @@
+{
+  "id": "C23",
+  "title": "Later long evidence fixture",
+  "category": "performance",
+  "caption": "Separate WP4.6 campaign; do not merge with C21 into a pooled latency estimate.",
+  "sources": "wp4_6",
+  "png": "figures/performance/C23_later_long_evidence_fixture.png",
+  "pdf": "figures/performance/C23_later_long_evidence_fixture.pdf",
+  "svg": "figures/performance/C23_later_long_evidence_fixture.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

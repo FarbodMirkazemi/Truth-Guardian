@@ -1,0 +1,3172 @@
+{
+  "files": [
+    {
+      "path": "Truth-Guardian-Frontend/data/peacock-input.json",
+      "bytes": 1876,
+      "sha256": "607243508e4cba324fdc49fc70e829dab631bfc2741ec89738919eaebe2b30d7",
+      "category": "historical_example_external_rights_review",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "Truth-Guardian-Frontend/data/peacock-input.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "Truth-Guardian-Frontend/data/peacock-input.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/data/peacock.json",
+      "bytes": 26285,
+      "sha256": "07fd7c3533538a3bd7f3ebaf693b204e71a4e86f29512cb6f16e2ef1cbb4cbdc",
+      "category": "historical_example_external_rights_review",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "Truth-Guardian-Frontend/data/peacock.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "Truth-Guardian-Frontend/data/peacock.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/artifacts/calibrator.v1.json",
+      "bytes": 4122,
+      "sha256": "b7c3e05f6cedb921bb29aadd5f39dbc5ca05c7759e347a9079f4a1ef5d9ad4a1",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/artifacts/calibrator.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/artifacts/calibrator.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/artifacts/selection_lock.json",
+      "bytes": 439,
+      "sha256": "2dcc7b531384bd521ec8ef13b8a3f6a4f8db018f947bc5b1b40f5772343295a4",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/artifacts/selection_lock.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/artifacts/selection_lock.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/configs/output.schema.v2.json",
+      "bytes": 9114,
+      "sha256": "dbff52674730d45fa1cff051eb7cca58eb51f5c802727d84897f81882915493f",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/configs/output.schema.v2.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/configs/output.schema.v2.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/configs/production.v1.json",
+      "bytes": 389,
+      "sha256": "f67082ab7559229edc0fff8c6b501baca433bc61618a8e7947897418b16ca527",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/configs/production.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/configs/production.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/configs/protocol.v1.json",
+      "bytes": 5138,
+      "sha256": "3892aa36abacc7ed802f5c13cad9ea319fbf68cc9c4f01ba0f466bfc0ffcba43",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/configs/protocol.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/configs/protocol.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/configs/runtime_manifest.v1.json",
+      "bytes": 11431,
+      "sha256": "332ccb8a2c1be1ccdbf1c391b354af88b0c5b22ffcb2d02091fcfc8e3803d19e",
+      "category": "runtime_configuration",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/configs/runtime_manifest.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/configs/runtime_manifest.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/__init__.py",
+      "bytes": 50,
+      "sha256": "77c1a8f1bf380e159c2e8eccdeb5c50d1501b0c9e32fde0d17ebe64d55c8d5c4",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/__main__.py",
+      "bytes": 806,
+      "sha256": "a4b6f36401017a3606b59bda390830d59e1d8353fdd7d7c1b921bd1301be67e6",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/__main__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/__main__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/integrity.py",
+      "bytes": 1499,
+      "sha256": "2a5750f947c1fd8379060678829404c0c6fe9370d21951d4a2e9b8ac5f914a6f",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/integrity.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/integrity.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/migration.py",
+      "bytes": 492,
+      "sha256": "99edc3542b7c5169d783f027bdab5c48d3c8f9436a5a385fb7c3a09494dd8262",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/migration.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/migration.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/preparation.py",
+      "bytes": 1804,
+      "sha256": "78f5c2602769faa6efb7eebd56a6dc4195865d977251a167a5ffb482b7c751bf",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/preparation.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/preparation.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/runtime.py",
+      "bytes": 5870,
+      "sha256": "11dbfb64d57fc8f291153821e3e9e8682af37c0a0b3ffb9b2f9e13574ed15647",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/runtime.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/runtime.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/scoring.py",
+      "bytes": 9822,
+      "sha256": "754547f6a09252c5490e39fbb2a61fc63ce6d08e0765bbc09ee885365d05b609",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/scoring.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/scoring.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_1/src/truth_guardian_wp3/validation.py",
+      "bytes": 4024,
+      "sha256": "13819fa2599e3bb0540457bd048e7630fb0d0f25804838eee31ffa0bc45c3c15",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_1/src/truth_guardian_wp3/validation.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_1/src/truth_guardian_wp3/validation.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/__init__.py",
+      "bytes": 108,
+      "sha256": "6e6275237222bcb4ea4c70a5a4b73032ab7f513200ddccdea446d169b1ab66b6",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/__main__.py",
+      "bytes": 570,
+      "sha256": "30f2d94ee4f162fc8b17abff265b0b517b7e0a69ba4dffc0feaeb69216a1fce8",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/__main__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/__main__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/extraction_research.py",
+      "bytes": 417,
+      "sha256": "3ba6ff8663cdfdd1f51f79b7e0b5eb18320e85d89a7310e85c7a7ab1bee0adbc",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/extraction_research.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/extraction_research.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/features.py",
+      "bytes": 7671,
+      "sha256": "575edaa66c31598a71d0de65fc1005f2909ce7fba39d4c02379ee008edd8de45",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/features.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/features.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/models.py",
+      "bytes": 820,
+      "sha256": "0226a7555f82bd77052c9c262ba82ae4470e9da080363bb04cb19a0b4b64c8b7",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/models.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/models.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_2/src/truth_guardian_wp32/runtime.py",
+      "bytes": 6896,
+      "sha256": "2f604ab424a54579a714ec141d021f985cbbb11aa3cfd526237388a7a934642d",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_2/src/truth_guardian_wp32/runtime.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_2/src/truth_guardian_wp32/runtime.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/configs/controlled_ablation_addendum.json",
+      "bytes": 466,
+      "sha256": "c9afca8b9ec9063117d35f6f5899fea1d06c32c024202cd2a6bb495b0b2a945e",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/controlled_ablation_addendum.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/controlled_ablation_addendum.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/final_training_addendum.json",
+      "bytes": 693,
+      "sha256": "c078b9bcc20c3c2515bf74e8f3c53f09b700b51507f5249a973d99ee91b149a9",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/final_training_addendum.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/final_training_addendum.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/output.schema.v4.json",
+      "bytes": 9796,
+      "sha256": "caba8cc0a80f8565c32878ad0e2e3b7fd3e886f8b2ea141654401372337e704e",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/output.schema.v4.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/output.schema.v4.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/policies.v1.json",
+      "bytes": 123939,
+      "sha256": "aae0fc3541fca003308bba4066f2293027be9d55acdae60228394759d480173b",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/policies.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/policies.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/protocol.v1.json",
+      "bytes": 3044,
+      "sha256": "95f4be5e1dd7b4966ac9b484fe892fb9d6e5a12eef1282509a29f185b6a8f0a3",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/protocol.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/protocol.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/roles.v1.json",
+      "bytes": 1543942,
+      "sha256": "073ff0243a44eb217ba803ac3047836e0b7c62519540606d20e8733c66cc4359",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/roles.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/roles.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/selected_training.v1.json",
+      "bytes": 13223,
+      "sha256": "7b15429cf9c87e80acffdc7539e59e50c3e71a2053ba734564d5039e4c654c74",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/selected_training.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/selected_training.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/selection.v1.json",
+      "bytes": 687,
+      "sha256": "995924ce060f1f1f5262ad8fffb239a69f07c2429ce275842c63f5acaaa028fd",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/selection.v1.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/selection.v1.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/configs/training_budget_addendum.json",
+      "bytes": 797,
+      "sha256": "280c1266eff96d25a18023da895c47b4397b0ce0b0b845b468f1e2544a9b7a73",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/configs/training_budget_addendum.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/configs/training_budget_addendum.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/README.md",
+      "bytes": 4638,
+      "sha256": "f78f5431f22ed091825df0462f53fbcc9150fc5e465611d6d989b0ad8abf9644",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/README.md",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/README.md",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/acquisition.json",
+      "bytes": 1794,
+      "sha256": "7b94a1fd97c54e197a4ebe65d88dbbbfee79f52f09a3716dae86c3bdbf27e877",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/lettuce_base/acquisition.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/lettuce_base/acquisition.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/config.json",
+      "bytes": 1271,
+      "sha256": "6014110fa75f5dd5a422417813b18403c34022b53479cd6e68b140859bad69c1",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/config.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/config.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/model.safetensors",
+      "bytes": 598439784,
+      "sha256": "bbd64cc0ce5886bcb35a595622851f8b79bc2ece3284d254a7f08b32817a266e",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/model.safetensors",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/model.safetensors",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/special_tokens_map.json",
+      "bytes": 694,
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/special_tokens_map.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/special_tokens_map.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/tokenizer.json",
+      "bytes": 3583228,
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/tokenizer.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/tokenizer.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_base/tokenizer_config.json",
+      "bytes": 20840,
+      "sha256": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+        "revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-base-modernbert-en-v1/resolve/bbd77832f52f9bd87546a3924c032467921f5c34/tokenizer_config.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-base-modernbert-en-v1",
+      "version_or_revision": "bbd77832f52f9bd87546a3924c032467921f5c34",
+      "required_destination": "wp3_4/models/lettuce_base/tokenizer_config.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/README.md",
+      "bytes": 4640,
+      "sha256": "c47e511824858b3f076c7ed086454197f92801dee0cd456491be6c6e9894ecd7",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/README.md",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/README.md",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/acquisition.json",
+      "bytes": 1802,
+      "sha256": "1547ab72211152ac8c6c1e272e4818bd9083eda481ef20e0e60138655d7409c5",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/lettuce_large/acquisition.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/lettuce_large/acquisition.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/config.json",
+      "bytes": 1278,
+      "sha256": "1b5bb2dedfaccc77e48fc65c4b9b517422b54607c2a102de8e70765eef0b80bc",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/config.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/config.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/model.safetensors",
+      "bytes": 1583351632,
+      "sha256": "0a875eb5c073dce78b45648f915b4c0a115725487badd3c907317e2e37c6342d",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/model.safetensors",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/model.safetensors",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/special_tokens_map.json",
+      "bytes": 694,
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/special_tokens_map.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/special_tokens_map.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/tokenizer.json",
+      "bytes": 3583228,
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/tokenizer.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/tokenizer.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/lettuce_large/tokenizer_config.json",
+      "bytes": 20840,
+      "sha256": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+        "revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+        "url": "https://huggingface.co/KRLabsOrg/lettucedect-large-modernbert-en-v1/resolve/22296c700ef0ba4ab3e5c9afffa0185caaf61e52/tokenizer_config.json",
+        "license_assertion": "mit",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "KRLabsOrg/lettucedect-large-modernbert-en-v1",
+      "version_or_revision": "22296c700ef0ba4ab3e5c9afffa0185caaf61e52",
+      "required_destination": "wp3_4/models/lettuce_large/tokenizer_config.json",
+      "license": "mit",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/README.md",
+      "bytes": 8427,
+      "sha256": "40539466fa1117be4693b8f1fdfdac81fac3c5db472ff57bc05d013d48eafa82",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/README.md",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/README.md",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/acquisition.json",
+      "bytes": 1784,
+      "sha256": "fa87cb300b48f36d40e83afccb46931c29a17ceb422305c813da69f850fcc088",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/modernbert_base/acquisition.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/modernbert_base/acquisition.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/config.json",
+      "bytes": 1193,
+      "sha256": "1609d59e627c33eaed524b4f01e546d42e84190a079a5a5ded84b212c41c324f",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/config.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/config.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/model.safetensors",
+      "bytes": 598635032,
+      "sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/model.safetensors",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/model.safetensors",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/special_tokens_map.json",
+      "bytes": 694,
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/special_tokens_map.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/special_tokens_map.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/tokenizer.json",
+      "bytes": 2132967,
+      "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/tokenizer.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/tokenizer.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_base/tokenizer_config.json",
+      "bytes": 20810,
+      "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-base",
+        "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/tokenizer_config.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-base",
+      "version_or_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+      "required_destination": "wp3_4/models/modernbert_base/tokenizer_config.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/README.md",
+      "bytes": 8427,
+      "sha256": "40539466fa1117be4693b8f1fdfdac81fac3c5db472ff57bc05d013d48eafa82",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/README.md",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/README.md",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/acquisition.json",
+      "bytes": 1792,
+      "sha256": "7127310daac35324ea55d6d88781ba80c93c0bc7c79ee46cb7a6563d4b823202",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/modernbert_large/acquisition.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/modernbert_large/acquisition.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/config.json",
+      "bytes": 1194,
+      "sha256": "55dca68059e98f0debf8eb63ab355c451c65b1f5d90fdca4754113fdaadd2cca",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/config.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/config.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/model.safetensors",
+      "bytes": 1583544840,
+      "sha256": "44510fec5d3a81a1877f225637b869495f18e55f6f23a09abb9be0acc030295f",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/model.safetensors",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/model.safetensors",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/special_tokens_map.json",
+      "bytes": 694,
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/special_tokens_map.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/special_tokens_map.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/tokenizer.json",
+      "bytes": 2132967,
+      "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/tokenizer.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/tokenizer.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/modernbert_large/tokenizer_config.json",
+      "bytes": 20810,
+      "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2",
+      "category": "integrity_only_nonselected_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "answerdotai/ModernBERT-large",
+        "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+        "url": "https://huggingface.co/answerdotai/ModernBERT-large/resolve/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13/tokenizer_config.json",
+        "license_assertion": "apache-2.0",
+        "review": "Model license and underlying source/data rights are distinct; preserve notices."
+      },
+      "resource_name": "answerdotai/ModernBERT-large",
+      "version_or_revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13",
+      "required_destination": "wp3_4/models/modernbert_large/tokenizer_config.json",
+      "license": "apache-2.0",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/clean_hybrid.joblib",
+      "bytes": 648112,
+      "sha256": "f5425daef21c82da792bf39c650930b89ad16e3ab1c87861e429b9c2ebea0dba",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/clean_hybrid.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/clean_hybrid.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/clean_hybrid_cal.joblib",
+      "bytes": 40,
+      "sha256": "2c278fc448fbbefb3ed90b2d751460eb1d90831dbb154ccb18053e895a3242ec",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/clean_hybrid_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/clean_hybrid_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/exposed_hybrid.joblib",
+      "bytes": 53385,
+      "sha256": "c894cf929498c75edd979a1d016c9ec0f56280e515733c4f209410444c69ff1b",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/exposed_hybrid.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/exposed_hybrid.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/exposed_hybrid_cal.joblib",
+      "bytes": 40,
+      "sha256": "2c278fc448fbbefb3ed90b2d751460eb1d90831dbb154ccb18053e895a3242ec",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/exposed_hybrid_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/exposed_hybrid_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/final_multitask_cal.joblib",
+      "bytes": 912,
+      "sha256": "c7163069716a5d21eefd0f7ad2736865e7339f7380d95b03f142ecf53443b0d6",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/final_multitask_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/final_multitask_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/final_response_cal.joblib",
+      "bytes": 912,
+      "sha256": "1dd7287418808b151f53807f70b2594f470a813ad03423b7d7d47af0e32504bc",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/final_response_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/final_response_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/final_token_cal.joblib",
+      "bytes": 912,
+      "sha256": "c0e72e1573af00b9ef01133e434d6de2c6b647fa0a808763ea0dbd5085011741",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/final_token_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/final_token_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/lettuce_base_cal.joblib",
+      "bytes": 40,
+      "sha256": "2c278fc448fbbefb3ed90b2d751460eb1d90831dbb154ccb18053e895a3242ec",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/lettuce_base_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/lettuce_base_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/lettuce_large_cal.joblib",
+      "bytes": 40,
+      "sha256": "2c278fc448fbbefb3ed90b2d751460eb1d90831dbb154ccb18053e895a3242ec",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/lettuce_large_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/lettuce_large_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/nli_only.joblib",
+      "bytes": 192817,
+      "sha256": "3d803bac872ce39124b7a92551535a3fa4088230a03e8a67f1147a47c7134173",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/nli_only.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/nli_only.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/nli_only_cal.joblib",
+      "bytes": 56,
+      "sha256": "7a019ba07c83e227994224fecc0145945b32da3f107ea1b9497c532dc1a9f21c",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/nli_only_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/nli_only_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/no_nli.joblib",
+      "bytes": 2849,
+      "sha256": "03ed00c028ae788d6ab41de4662d6611dfef0c4391885811780c8f6de270fab7",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/no_nli.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/no_nli.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/no_nli_cal.joblib",
+      "bytes": 40,
+      "sha256": "2c278fc448fbbefb3ed90b2d751460eb1d90831dbb154ccb18053e895a3242ec",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/no_nli_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/no_nli_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/no_numeric.joblib",
+      "bytes": 193889,
+      "sha256": "67196c31bd4a9fcdc1a7299a764b1661dde5f0f698a52f186861dd8499edea38",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/no_numeric.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/no_numeric.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/policies/no_numeric_cal.joblib",
+      "bytes": 56,
+      "sha256": "8bff3531edb51170521d50a0a4e3879560d1ecb748ef325b1f1f530bee5ed98b",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/policies/no_numeric_cal.joblib",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/policies/no_numeric_cal.joblib",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_multitask/best.pt",
+      "bytes": 3290914,
+      "sha256": "f42bd0185601ec7a65c620afdb4b248bd0e961d692d4626227dcc53fce11c2e2",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_multitask/best.pt",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_multitask/best.pt",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_multitask/complete.json",
+      "bytes": 736,
+      "sha256": "3de3b980835934da0f1ee24dcfb8e52ca7a0408418f818f83fa3ac6b16bf8570",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_multitask/complete.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_multitask/complete.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_multitask/config.json",
+      "bytes": 219460,
+      "sha256": "ff5de0d88f29a75fe3467d88fb2052ef56a434549237b41f06186de1709c0047",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_multitask/config.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_multitask/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_response/best.pt",
+      "bytes": 80269224,
+      "sha256": "1b34387ab7019442cf6c2ca7935d52d3dc2f59f60be8aa079c88188c76b749a8",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_response/best.pt",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_response/best.pt",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_response/complete.json",
+      "bytes": 730,
+      "sha256": "0932fac7737dba2421c2b4341334f3dc9888f8857733159c12eb791e4e2badc6",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_response/complete.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_response/complete.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_response/config.json",
+      "bytes": 219465,
+      "sha256": "6773e5375b2606b8ab97e470f7f1de790bba5872b4f8f0d108f6a328eb982c22",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_response/config.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_response/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_token/best.pt",
+      "bytes": 596096702,
+      "sha256": "5b468b8452ffc60ff1b1218835ce7798394be0de0fa52ca70351e39843f09540",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_token/best.pt",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_token/best.pt",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_token/complete.json",
+      "bytes": 729,
+      "sha256": "cf7ac3310fa6601826a19aaddb602b4ffa8523f813c1e770ff431579674bfb0b",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_token/complete.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_token/complete.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/models/trained/final_token/config.json",
+      "bytes": 218827,
+      "sha256": "97cbcbaf8983f6feef95319a0e1ba4bb5dde45ebd10ca35b1f9a6c832db562c1",
+      "category": "model_asset",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/models/trained/final_token/config.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/models/trained/final_token/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/__init__.py",
+      "bytes": 182,
+      "sha256": "62317887fc615d256036967f8b52f6f6535c176a49403da06a3033c0f40f33b9",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/__main__.py",
+      "bytes": 566,
+      "sha256": "b060b6c17d1f2e69877bc0e7ba9a1929e17721f6eb33be6d899e196dcc506116",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/__main__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/__main__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/encoding.py",
+      "bytes": 3009,
+      "sha256": "da6c1fc41fd795cb4de3e4848f3f22bb16c4404439d1079e20b40a5d82da3fae",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/encoding.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/encoding.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/engine.py",
+      "bytes": 5588,
+      "sha256": "6a6c9980f9abf79bafad178e5f933f293edb7769201513c90ce00d8d404e00fb",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/engine.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/engine.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/learning.py",
+      "bytes": 1757,
+      "sha256": "876166c265df42a47d0b02686305ada627e25814f68a32b68732dae1c0c27178",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/learning.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/learning.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/metrics.py",
+      "bytes": 3465,
+      "sha256": "8e8d89410f157ca2bac8c529a5134f7af1b9b7aba991b447dfb46502ec4f82dd",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/metrics.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/metrics.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/model.py",
+      "bytes": 3102,
+      "sha256": "05c38bd2a5fb4c87f1e5cfc277b12245d0463ce01748f4c0afbf9a5757ed965e",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/model.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/model.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/runtime.py",
+      "bytes": 9604,
+      "sha256": "0f5a598cd1896120395ad6c5fc663d260122ca01ee115a6c3b10bb43a3eaac01",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/runtime.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/runtime.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/typed_verification.py",
+      "bytes": 11075,
+      "sha256": "0832cf1c2034bedd44d172f7a8b3c30dd1b0213a2a938d94002aff1612dd7762",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/typed_verification.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/typed_verification.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_4/src/truth_guardian_wp34/verification.py",
+      "bytes": 3947,
+      "sha256": "c2b6c52116b046a5a288fdd5ada67b4c3961bfa4d01def01b4993fd667b4e8a1",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_4/src/truth_guardian_wp34/verification.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_4/src/truth_guardian_wp34/verification.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_5/run_wp35.py",
+      "bytes": 10145,
+      "sha256": "f15d12b5a1541b7e2a06ac94ce15a200542c6a43fe6cf8091949944104de8427",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_5/run_wp35.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_5/run_wp35.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_6/final_model_config.json",
+      "bytes": 29615,
+      "sha256": "d0cc28117e1688c0fb40b75b436c1e8600e94eb5e0829e7451d2b2c4b68c8edb",
+      "category": "runtime_configuration",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_6/final_model_config.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_6/final_model_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_6/model_manifest.json",
+      "bytes": 9401,
+      "sha256": "e390b8f53e7126f92e6f94c3469c41df24bf3eceb448d9930371702208c2afed",
+      "category": "runtime_configuration",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_6/model_manifest.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_6/model_manifest.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/MODEL_REGISTRY.json",
+      "bytes": 13607,
+      "sha256": "9094ff3ea7923e294719713654f61b79347557fb75fa61fb453e04a9cb81cd6a",
+      "category": "runtime_configuration",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/MODEL_REGISTRY.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/MODEL_REGISTRY.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/datasets/manifests/train_feature_subset.json",
+      "bytes": 85483,
+      "sha256": "286f9d19085fa872c3a49d30095f8a8b0f464181253949942d2afed2b54927c4",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/datasets/manifests/train_feature_subset.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/datasets/manifests/train_feature_subset.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/ASSETS.json",
+      "bytes": 4195,
+      "sha256": "5b1e098f7a6d065c855d704d6aceceed08314a90a413b0e5ad977eadc8d23554",
+      "category": "runtime_configuration",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/models/ASSETS.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/models/ASSETS.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/README.md",
+      "bytes": 23571,
+      "sha256": "4ffce2b113463476777ccc8efd1f0ea0571510a96a2c84f2d2aab152951b13ca",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/README.md",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/README.md",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/added_tokens.json",
+      "bytes": 23,
+      "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/added_tokens.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/added_tokens.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/config.json",
+      "bytes": 1090,
+      "sha256": "a6c616d6dabeacf90fd0e776c741d3f0f30a05533ccf0bd3b5b62e94cfaa8d57",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/model.safetensors",
+      "bytes": 368877646,
+      "sha256": "06d6fd89edd4f97816831626daafbdb0b029cf63bae8edc0bccab1d64e2e7707",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/model.safetensors",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/model.safetensors",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/special_tokens_map.json",
+      "bytes": 286,
+      "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/special_tokens_map.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/special_tokens_map.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/spm.model",
+      "bytes": 2464616,
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/spm.model",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/spm.model",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/tokenizer.json",
+      "bytes": 8656646,
+      "sha256": "05402ffae6dd382a8491b1d29bfc139bec5d332662e86a026f433ce54c25c202",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/tokenizer.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/tokenizer.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/base/tokenizer_config.json",
+      "bytes": 1284,
+      "sha256": "557b3d33d3f41b81ad769244e506549e98a1857d41dd58160aacd4d98d710b5a",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/resolve/6f5cf0a2b59cabb106aca4c287eed12e357e90eb/tokenizer_config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "version_or_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "required_destination": "wp3_handoff/models/base/tokenizer_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/1_Pooling/config.json",
+      "bytes": 190,
+      "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/1_Pooling/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/config.json",
+      "bytes": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/config_sentence_transformers.json",
+      "bytes": 116,
+      "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/config_sentence_transformers.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/data_config.json",
+      "bytes": 39265,
+      "sha256": "32edcb108fc2516b920734a862ae0692bcae1c5d45d5f8d972cb0d53434a4c54",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/data_config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/data_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/model.safetensors",
+      "bytes": 90868376,
+      "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/model.safetensors",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/modules.json",
+      "bytes": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/modules.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/sentence_bert_config.json",
+      "bytes": 53,
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/sentence_bert_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/special_tokens_map.json",
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/special_tokens_map.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/tokenizer.json",
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/tokenizer.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/tokenizer_config.json",
+      "bytes": 350,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/tokenizer_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/encoder/vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "version_or_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "required_destination": "wp3_handoff/models/encoder/vocab.txt",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/README.md",
+      "bytes": 7580,
+      "sha256": "216c3ac9ea77beec4e35a347c8b4edc47fbb3465e7c2a00dc923ae7b975cf346",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/README.md",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/README.md",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/config.json",
+      "bytes": 1056,
+      "sha256": "7f9d420b616691c5b575bab8839719aefbddc656d8e1316519414b097ce43e3d",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/model.safetensors",
+      "bytes": 870182606,
+      "sha256": "c03cd208bf920b4fbbb182a0535859a566e8acc3477d2b536bf87b769978524b",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/model.safetensors",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/model.safetensors",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/special_tokens_map.json",
+      "bytes": 156,
+      "sha256": "fcfbeb4e25cd37fb5b8030406394253b245230fd3b552750092bab7d24d827da",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/special_tokens_map.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/special_tokens_map.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/spm.model",
+      "bytes": 2464616,
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/spm.model",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/spm.model",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/tokenizer.json",
+      "bytes": 8648889,
+      "sha256": "7aa118770f066a74530d161c7d0b994d0629cc0ff3a0df213f184192773f960a",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/tokenizer.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/tokenizer.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/models/large/tokenizer_config.json",
+      "bytes": 395,
+      "sha256": "556a192d83e3edb45a09a6207095dd9295c3b2279062e5cc430feac4cb7a0817",
+      "category": "upstream_weight_or_tokenizer",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "pinned_upstream_model_snapshot",
+        "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+        "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+        "url": "https://huggingface.co/MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli/resolve/b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7/tokenizer_config.json",
+        "review": "Use original pinned asset metadata and SHA256; no arbitrary latest model."
+      },
+      "resource_name": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+      "version_or_revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+      "required_destination": "wp3_handoff/models/large/tokenizer_config.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "externally acquired runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/manifests/frozen_splits.json",
+      "bytes": 308951,
+      "sha256": "8b8bc543a2970a7a56c4fbb34c030dd5d408351ac9c0f01220eed6ceb8c69e71",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/manifests/frozen_splits.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/manifests/frozen_splits.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/__init__.py",
+      "bytes": 112,
+      "sha256": "8c06d3604028107d11a9a741880ef845e5328fb346a2af35ce5f119398f9fd09",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/chunking.py",
+      "bytes": 7737,
+      "sha256": "fae9f03912d1026d2e84559c9905c42fc0405ebef76f840187aef2e383843e58",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/chunking.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/chunking.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/claim_extraction.py",
+      "bytes": 7908,
+      "sha256": "8193315e4cb43aafe472c6487a266c9d5b238cb0a671e3cb1b1bbda88458a025",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/claim_extraction.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/claim_extraction.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/cleaning.py",
+      "bytes": 10228,
+      "sha256": "a5da37e448e2f4a731bcdee8e16abe8d4f13a0ba0dbf61d4f6f88daf723a900f",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/cleaning.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/cleaning.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/config.py",
+      "bytes": 2937,
+      "sha256": "ebf3ce6c7bbf1efb44efac47b03a2851ce76505dce602972b7c0546179ff08f9",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/config.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/config.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/dataset.py",
+      "bytes": 3059,
+      "sha256": "8311a218e144d208f93ff2b6bf1ed0c4f20d8c27270db8c7e07f5622f396f4b6",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/dataset.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/dataset.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/eda.py",
+      "bytes": 7772,
+      "sha256": "8a6794ee43522f40fb5b12f65a6b270a523809b614df763470238407be401738",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/eda.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/eda.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/io_utils.py",
+      "bytes": 5004,
+      "sha256": "f5323002df68578948006d36af4252bffd753eb98e9a9bd9186412e80ce99eb8",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/io_utils.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/io_utils.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/pipeline.py",
+      "bytes": 7688,
+      "sha256": "c0c583293ef55e86ff89c3dee0f8e394055f8964b429a5f3e29ffdf2ad062d5b",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/pipeline.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/pipeline.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/__init__.py",
+      "bytes": 555,
+      "sha256": "013cf1936485aef07f461b1dcf6186b104966f4f1780335eaa4ecd1d3b90fea6",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/bm25.py",
+      "bytes": 2537,
+      "sha256": "ac428cc30172ae3b68afebf3a61326efe3e9b28afccc10f374d04bf1e82fbbb2",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/bm25.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/bm25.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/evaluation.py",
+      "bytes": 4781,
+      "sha256": "8d2f1add56b08cdafbc5a0a656bee3411176c9214679b87433ecd52f1307d1c1",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/evaluation.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/evaluation.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/hybrid.py",
+      "bytes": 1459,
+      "sha256": "14a3d3982e316562b867a79794a54543389dcf5a8be0fa5e93964b3c35e50a5c",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/hybrid.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/hybrid.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/semantic.py",
+      "bytes": 7580,
+      "sha256": "b44abbc66867dd9c77f9859c02e79b3ef858bf13c3237ea74a2b0214fc52bea5",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/semantic.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/retrieval/semantic.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/schema.py",
+      "bytes": 2661,
+      "sha256": "3d4814113abdac2f453906e3567c1c2979871f73bc235412ac8e786e01a97f38",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/schema.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/schema.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/text_utils.py",
+      "bytes": 4986,
+      "sha256": "50c738617b49d0828d497e53727520f46fe76356fda49d323c91c5b4d5ad51ec",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/text_utils.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/text_utils.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp1/src/truth_guardian/tokenization.py",
+      "bytes": 2574,
+      "sha256": "d6130a919622b21563118fc0607db04c20ced160702d11d50ba57d4d6ba1d476",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp1/src/truth_guardian/tokenization.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp1/src/truth_guardian/tokenization.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/configs/ablation_cohort.json",
+      "bytes": 581,
+      "sha256": "69424db34a121fc5afdb736b0ec164bec19f89a67a171d06051defe0334f8c75",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/configs/ablation_cohort.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/configs/ablation_cohort.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/configs/protocol.json",
+      "bytes": 1491,
+      "sha256": "d20a881f69af9e6f2f19fdd8a1ed8c1035502ff61dbc8efe99872b243508af52",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/configs/protocol.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/configs/protocol.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/configs/selection.json",
+      "bytes": 11296,
+      "sha256": "2b5fcc0516806d41a2a7f65655f20a645413a4a4cf97ff476d7ec5a5a728e1b5",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/configs/selection.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/configs/selection.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/__init__.py",
+      "bytes": 109,
+      "sha256": "0f17a7bc773eae0ecb094ac330543a86e5221e2f9d4f84e7efad08071c4fb20a",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/baseline.py",
+      "bytes": 2015,
+      "sha256": "3b5c0072aa1b455d82e747619c72954f4d1cc98be38772f3e69a1c726ae0a427",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/baseline.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/baseline.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/cache.py",
+      "bytes": 1434,
+      "sha256": "d10202553786ca1c0d03d3b137a6e24245146f22668dc52751bf6debe6543cb0",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/cache.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/cache.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/common.py",
+      "bytes": 1316,
+      "sha256": "8565afc31771bb4003120fe3f49fc6340c8b8a9d45c3d8b7ee9b2701dc9f1720",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/common.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/common.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/decisions.py",
+      "bytes": 3701,
+      "sha256": "56dae9d8d69f377a4d2a7b2dbb7c4fdab511a3f476115826eec2000b099a3f5b",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/decisions.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/decisions.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/evaluation.py",
+      "bytes": 2199,
+      "sha256": "44b8cc5eb3fbc2ab2d97591ec430b5aaf18edf8d477ed2839458408309b61080",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/evaluation.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/evaluation.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/human.py",
+      "bytes": 2091,
+      "sha256": "bf029e1c007e5866a70bd636b00594213d0b62fad79569dd92fba536489c43c0",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/human.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/human.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/inputs.py",
+      "bytes": 2619,
+      "sha256": "6aeaa6342e458066c1991c532123a69df6811190453561b084851feb2d742897",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/inputs.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/inputs.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/nli.py",
+      "bytes": 5529,
+      "sha256": "617dc8c7cacbe788534b6b8a9e243eb39b1b8c962e5da8c7eb5acafd33ccf1e3",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/nli.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/nli.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/pipeline.py",
+      "bytes": 4076,
+      "sha256": "3e79f6827bed7495ede46e9298303de1c72536ed2943059b743b178bb6a5cff3",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/pipeline.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2/src/truth_guardian_model/pipeline.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/configs/experiment_budget.json",
+      "bytes": 587,
+      "sha256": "f947a0ddb2aa6a32e6bf0b32a8780b2c6c404949e2e7bb3aac86c9a3fa1db50d",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/configs/experiment_budget.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/configs/experiment_budget.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/configs/selected_retrieval.json",
+      "bytes": 565,
+      "sha256": "b6d1850ee64affe1ca6977fc1e2c2a3bf558247396be8cafa8f54fa3454f068a",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/configs/selected_retrieval.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/configs/selected_retrieval.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/configs/selected_training.json",
+      "bytes": 366,
+      "sha256": "46bc8a64ade259c58d7bb058abc878ea9227051d898790853ecebf38354bb660",
+      "category": "frozen_integrity_dependency",
+      "included_in_application_archive": false,
+      "redistribution": "excluded_acquire_or_supply_privately_with_rights_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/configs/selected_training.json",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/configs/selected_training.json",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "owner-supplied runtime artifact"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/common.py",
+      "bytes": 1237,
+      "sha256": "c5b69f632f5ac863b4a276228e35cdf55da7dae5c94bddc6b7f7f39fd0c14f65",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/common.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/common.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/extraction.py",
+      "bytes": 4725,
+      "sha256": "82136e2d0623b3dae9b3dcc298a23e65e409c8516490d4088c6d7c3c86f3e6ba",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/extraction.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/extraction.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/model.py",
+      "bytes": 645,
+      "sha256": "9633d5094f270437786721523b9286b7fbb412e59c1bd3febdf8cd2d0bfd5570",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/model.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/model.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/native_model.py",
+      "bytes": 3655,
+      "sha256": "9b9a121a003fb65ee0f52f24d2b93c6836d88bcba1eae8107dd010218ef6f79d",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/native_model.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/native_model.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/pipeline.py",
+      "bytes": 1279,
+      "sha256": "9fd4e290cf2742ecaeb5d5b35f9c870bafed4302733671fbe655d7b333a8ef17",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/pipeline.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/pipeline.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/portable.py",
+      "bytes": 2511,
+      "sha256": "8965c56fa8de731482033e7930da55e8b0fff0be23889f27019ae46c631c4631",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/portable.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/portable.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/previous_work/wp2_1/src/retrieval.py",
+      "bytes": 3519,
+      "sha256": "01cf145cdeed1033d55193f32c201c77e99be6a1ccb32c374bb0b19e77f716d8",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/previous_work/wp2_1/src/retrieval.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/previous_work/wp2_1/src/retrieval.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/src/evaluation.py",
+      "bytes": 5767,
+      "sha256": "74b6295600a017318125e9e34eddb1df05a6c6e577aed7115807d29a1d974f7e",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/src/evaluation.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/src/evaluation.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/src/handoff_utils.py",
+      "bytes": 1340,
+      "sha256": "7e462c2d248c2272912d2da4cffd781af8c564daf78ea8fcb9de5c103ea267ca",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/src/handoff_utils.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/src/handoff_utils.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp3_handoff/src/unified.py",
+      "bytes": 8494,
+      "sha256": "18b487bc645c989ca0373e05783cb28eab0d664a66d600b80930977d50611b5a",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp3_handoff/src/unified.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp3_handoff/src/unified.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/__init__.py",
+      "bytes": 83,
+      "sha256": "598a66439d74f1e4ce205fc07502de9892db4913aad0d619e659239790ab7120",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/__init__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/__init__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/__main__.py",
+      "bytes": 870,
+      "sha256": "8ad35931001f8ee56fb4c678dbe977b872b87296b04b3dad9de9c17993421c28",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/__main__.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/__main__.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/app.py",
+      "bytes": 7367,
+      "sha256": "9b96c3169b0734e646770c0137c4089c0d33653bbb8832fa0537676c3ff9814a",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/app.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/app.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/model.py",
+      "bytes": 11206,
+      "sha256": "0cfe76a3794bad1da035ade45c1812e041ea801e2dcf63ef861aaa23aeba737d",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/model.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/model.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/schemas.py",
+      "bytes": 9548,
+      "sha256": "0802756e88b04a49daafa387d68379506f01d017179985dc49be75ad0ab81165",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/schemas.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/schemas.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/service.py",
+      "bytes": 6918,
+      "sha256": "bfd349a4f51072c7dd062784feff7de3e4e1ff890d64dcf43ff65bb7b9b8ed35",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/service.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/service.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    },
+    {
+      "path": "wp4_1/src/truth_guardian_service/settings.py",
+      "bytes": 1978,
+      "sha256": "76349823f80b68578fb1e135e58e9d594a6723caa6b171a5214deeaa0e6393d0",
+      "category": "runtime_source",
+      "included_in_application_archive": true,
+      "redistribution": "team_source_owner_review",
+      "acquisition": {
+        "method": "approved_project_asset_supply",
+        "instruction": "Provide this exact relative file from owner-authorized original handoff; verify SHA256. No retraining or substitution."
+      },
+      "resource_name": "wp4_1/src/truth_guardian_service/settings.py",
+      "version_or_revision": "exact SHA256-pinned owner handoff",
+      "required_destination": "wp4_1/src/truth_guardian_service/settings.py",
+      "license": "owner/contributor and underlying resource review required",
+      "distribution_class": "included source or configuration"
+    }
+  ],
+  "external_bytes": 6412069167,
+  "note": "Integrity-only nonselected assets remain required by frozen verifier; no hash weakening."
+}

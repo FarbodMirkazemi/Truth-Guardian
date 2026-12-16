@@ -1,0 +1,11 @@
+{
+  "id": "F06",
+  "title": "Evidence selection",
+  "category": "methodology",
+  "caption": "Evidence selection. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_2/artifacts/test_features.parquet",
+  "png": "figures/methodology/F06_evidence_selection.png",
+  "pdf": "figures/methodology/F06_evidence_selection.pdf",
+  "svg": "figures/methodology/F06_evidence_selection.svg",
+  "editable_source": "figures/methodology/F06_evidence_selection.dot"
+}

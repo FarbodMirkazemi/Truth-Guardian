@@ -1,0 +1,8 @@
+Component,Recorded configuration,Condition
+Host,Windows 11; 16 GB RAM,Memory headroom required
+CPU,i5-13420H; 12 logical,Short fixture may be faster
+GPU,RTX 4050 Laptop; 6141 MiB,CUDA longer-input advantage
+Python / torch,3.12.9 / 2.6.0+cu124,Prepared isolated environment
+Transformers / sklearn,4.48.3 / 1.7.2,Pinned runtime
+Queue,1 worker; 2 waiting,Bounded workload
+Assets,External pinned models,Not bundled in application ZIP

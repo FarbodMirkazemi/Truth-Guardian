@@ -1,0 +1,2 @@
+* -text
+# Exact frozen trust-root bytes and lockfiles must survive checkout unchanged.

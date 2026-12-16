@@ -1,0 +1,11 @@
+{
+  "id": "C11",
+  "title": "Precision recall curves",
+  "category": "results",
+  "caption": "Saved scores on common Test n=2,672; AUROC and average precision are distinct summaries.",
+  "sources": "wp3_4/predictions/all_policy_evaluation.parquet",
+  "png": "figures/results/C11_precision_recall_curves.png",
+  "pdf": "figures/results/C11_precision_recall_curves.pdf",
+  "svg": "figures/results/C11_precision_recall_curves.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

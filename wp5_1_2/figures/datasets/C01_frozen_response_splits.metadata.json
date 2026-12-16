@@ -1,0 +1,11 @@
+{
+  "id": "C01",
+  "title": "Frozen response splits",
+  "category": "datasets",
+  "caption": "Response counts after 68 exact duplicate removals. Original labels, not project human validation.",
+  "sources": "wp3_4/data/response_training.parquet",
+  "png": "figures/datasets/C01_frozen_response_splits.png",
+  "pdf": "figures/datasets/C01_frozen_response_splits.pdf",
+  "svg": "figures/datasets/C01_frozen_response_splits.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

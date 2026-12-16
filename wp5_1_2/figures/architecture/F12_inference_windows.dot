@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="Validate question, answer and evidence"];
+n1 [label="Tokenize paired input and offsets"];
+n2 [label="Reference and answer windows; maximum 32"];
+n3 [label="CPU FP32 or CUDA mixed precision"];
+n4 [label="Maximum scores across overlapping offsets"];
+n5 [label="Aggregate response score and span slices"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n5;
+}

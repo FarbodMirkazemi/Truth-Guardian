@@ -1,0 +1,3 @@
+Evidence condition,Responses,Precision,Recall,F1
+query_ranked,60,0.9642857142857144,1.0,0.9818181818181818
+without_retrieval_ranker,60,0.7272727272727273,0.8888888888888888,0.8

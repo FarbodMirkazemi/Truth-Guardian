@@ -1,0 +1,89 @@
+[
+  {
+    "id": "cold_supported",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 23 halls.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls."
+      }
+    ]
+  },
+  {
+    "id": "contradictory",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 24 halls.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls."
+      }
+    ]
+  },
+  {
+    "id": "mixed",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 23 halls. It hosts an annual space festival.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls."
+      }
+    ]
+  },
+  {
+    "id": "known_false_positive",
+    "question": "Describe the fictional Zeran archive.",
+    "response": "The fictional Zeran archive has 17 rooms.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The fictional Zeran archive has 17 rooms."
+      }
+    ]
+  },
+  {
+    "id": "missing",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 23 halls.",
+    "references": []
+  },
+  {
+    "id": "unicode",
+    "question": "Describe the Neral museum.",
+    "response": "سلام 😀 é\nThe museum has 23 halls.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls."
+      }
+    ]
+  },
+  {
+    "id": "multiple",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 23 halls.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls."
+      },
+      {
+        "doc_id": "2",
+        "text": "Opening hours are 9 am to 5 pm."
+      }
+    ]
+  },
+  {
+    "id": "long_evidence",
+    "question": "Describe the Neral museum.",
+    "response": "The Neral museum has 23 halls.",
+    "references": [
+      {
+        "doc_id": "1",
+        "text": "The Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\nThe Neral museum has 23 halls.\n"
+      }
+    ]
+  }
+]

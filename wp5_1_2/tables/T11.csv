@@ -1,0 +1,13 @@
+Run,Adaptation,Task,LR,Updates,Rows
+final_multitask,lora,multitask,0.0002,2200,8189
+final_response,partial,response,2e-05,2400,8189
+final_token,full,token,1e-05,2050,8158
+pilot_multitask_large_partial,partial,multitask,2e-05,200,8189
+pilot_multitask_lora,lora,multitask,0.0002,200,8189
+pilot_multitask_partial,partial,multitask,2e-05,200,8189
+pilot_multitask_partial_hard,partial,multitask,2e-05,200,8189
+pilot_multitask_partial_lambda1,partial,multitask,2e-05,200,8189
+pilot_response_full,full,response,1e-05,200,8189
+pilot_response_partial,partial,response,2e-05,200,8189
+pilot_token_full,full,token,1e-05,200,8158
+pilot_token_partial,partial,token,2e-05,200,8158

@@ -1,0 +1,8 @@
+Evidence,Recorded scope,Interpretation
+Runtime manifest,176 files,"Identity, not accuracy"
+Release checksums,25 files,ZIP unchanged
+Recovery preservation,3 checkpoints,Historical recovery retained
+Release tests,129 = 122 + 7,Overlapping campaign
+Mock browser checks,19 checks,Mocked behavior
+Genuine browser fixtures,8 per device; 7 scored,Includes missing evidence
+Closeout regression,88 passed,Do not sum as unique with 129

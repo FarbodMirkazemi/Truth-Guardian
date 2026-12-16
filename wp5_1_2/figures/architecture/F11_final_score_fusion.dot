@@ -1,0 +1,21 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="Validated question + answer + references"];
+n1 [label="Paired input and reference windows"];
+n2 [label="Lettuce Large branch"];
+n3 [label="Clean Hybrid branch: 360 features"];
+n4 [label="Clip each raw score to [1e-7, 1 - 1e-7]"];
+n5 [label="s = 0.5 sL + 0.5 sH"];
+n6 [label="Hallucination if s >= 0.502388896556772"];
+n7 [label="Otherwise non-hallucination; unscorable -> abstain"];
+n0 -> n1;
+n1 -> n2;
+n1 -> n3;
+n2 -> n4;
+n3 -> n4;
+n4 -> n5;
+n5 -> n6;
+n6 -> n7;
+}

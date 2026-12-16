@@ -1,0 +1,43 @@
+[
+  {
+    "path": "wp5_1_2/report/Truth_Guardian_Scientific_Report.tex",
+    "change": "absolute private figure path to portable ../ path",
+    "original_sha256": "7e04a0aabc3d60ab476e6577fb3a38281937996ff9583632e4543598d7424cb6"
+  },
+  {
+    "path": "wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.tex",
+    "change": "absolute private figure path to portable ../ path",
+    "original_sha256": "33ebedcd6e277b79a5f2c297c4349030212e3cc780c3ce9087b2ab29c2d7ff44"
+  },
+  {
+    "path": "wp5_1_2/report/Truth_Guardian_Scientific_Report.docx",
+    "change": "local last-editor metadata replaced by project label; content unchanged"
+  },
+  {
+    "path": "wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.docx",
+    "change": "local last-editor metadata replaced by project label; content unchanged"
+  },
+  {
+    "path": "wp5_1_2/source/report-build/reference.docx",
+    "change": "local last-editor metadata replaced by project label; content unchanged"
+  },
+  {
+    "path": "wp5_1_2/report/Truth_Guardian_Scientific_Report.docx",
+    "path_metadata_fields_removed": 33,
+    "visible_document_text_unchanged": true
+  },
+  {
+    "path": "wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.docx",
+    "path_metadata_fields_removed": 17,
+    "visible_document_text_unchanged": true
+  },
+  {
+    "path": "wp5_1_2/source/report-build/reference.docx",
+    "path_metadata_fields_removed": 0,
+    "visible_document_text_unchanged": true
+  },
+  {
+    "path": "wp5_1_2/source/visualization-scripts/generate_figures.py",
+    "change": "Graphviz lookup on PATH; create output directories; reuse included screenshots if original research images absent; numerical logic unchanged"
+  }
+]

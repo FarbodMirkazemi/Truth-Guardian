@@ -1,0 +1,11 @@
+{
+  "id": "C22",
+  "title": "Recorded runtime memory",
+  "category": "performance",
+  "caption": "RSS and CUDA allocation are different measures; not logical parameter counts.",
+  "sources": "wp4_4_5",
+  "png": "figures/performance/C22_recorded_runtime_memory.png",
+  "pdf": "figures/performance/C22_recorded_runtime_memory.pdf",
+  "svg": "figures/performance/C22_recorded_runtime_memory.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

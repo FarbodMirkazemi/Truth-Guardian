@@ -1,0 +1,11 @@
+{
+  "id": "F03",
+  "title": "Dataset structure",
+  "category": "datasets",
+  "caption": "Dataset structure. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_4/data/response_training.parquet",
+  "png": "figures/datasets/F03_dataset_structure.png",
+  "pdf": "figures/datasets/F03_dataset_structure.pdf",
+  "svg": "figures/datasets/F03_dataset_structure.svg",
+  "editable_source": "figures/datasets/F03_dataset_structure.dot"
+}

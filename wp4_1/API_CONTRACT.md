@@ -1,0 +1,24 @@
+# API v1 contract and errors
+
+WP4.4 hardening clarification: structured evidence offsets can be unavailable. `claims[].evidence[].source_offsets[].start/end` are now paired integers or paired nulls; retain `field_path` and display the passage without inventing character alignment. The response warns with `evidence_offsets_unavailable`. This fixes a valid-input serialization failure without changing any model score, claim assessment or preprocessing. Current generated OpenAPI is in `../wp4_4_5/reports/openapi.json`; the WP4.1 saved specification remains historical.
+
+OpenAPI: reports/openapi.json or GET/openapi.json; docs at/docs. JSON schemas forbid unknown fields, including labels, cached scores and user-specified config. Body parsing is capped512KiB including chunked requests; body read inactivity is capped10 seconds. Total input defaults20000 code points. Response max100000 code points and question max10000 are also schema limits; aggregate limit is stricter by default.
+
+| Endpoint | Meaning |
+|---|---|
+| GET /api/v1/health | Process/event-loop liveness; does not imply model availability |
+| GET /api/v1/ready | 200ready or503starting/failed/stopping; busy/queued/load counters and actual device |
+| GET /api/v1/model | Frozen weights, threshold, model/scoring/fallback/offset semantics |
+| POST /api/v1/analyze | Synchronous response with bounded internal queue |
+
+Request: question:string(nonblank), response:string(nonblank), reference_context:null|string|array[{doc_id,text}]. Document IDs must be unique; at most20 documents. Missing/blank reference is allowed and returns a200abstention, never a negative factual verdict. Input text, including Persian/emoji/combining characters, is preserved. Unpaired surrogates and malformed structures are rejected. No external search or world-fact verification occurs.
+
+Result envelope: analysis_id; schema_version; completed/partial/abstained status; hallucination_detected/hallucination_not_detected/insufficient_evidence label; decision0/1/null; score0..1/null; frozen threshold; model_version; component_scores; original_response; spans; claims; document provenance; warnings; abstention_reasons; duration_seconds; queue_wait_seconds; device; policy_sha256 and scientific limitations. Calibrated probability is always null. A lower score is not verified truth. Partial legacy evidence coverage remains visible; response fusion and per-claim assessment must not be conflated.
+
+The inherited claim objects are upstream-schema-validated and strict API typed records. Their confidence field is an uncalibrated NLI score, not correctness probability. Evidence contains only actual retrieved supplied text, source offsets and NLI relationships. Localization comes from Lettuce; it is not an invented fused per-claim label. All source/answer spans are end exclusive. Top-level spans include start/end(Python code points) and start_utf16/end_utf16(JS code units). Legacy claim source spans use utf16_start/utf16_end where provided. Never normalize before rendering; use text nodes/escaped rendering rather than innerHTML. For RTL, preserve logical offsets and let the browser render direction. Combining marks remain separate code points.
+
+Errors have {analysis_id,status:"failed",error:{code,message,retryable}}. No exception stacks, raw input echoes, private paths or artifact filenames are returned. Codes: invalid_request422; input_too_large413; body_timeout408; model_not_ready503; artifact_missing_or_invalid/artifact_integrity/policy_mismatch503at readiness or request failure; device_unavailable503; model_already_in_use503; queue_saturated429; request_timeout504; device_out_of_memory503; component_unavailable/inference_failed500; service_stopping503. A disconnected client may have no transport response;499is an internal best-effort envelope. Unknown routes and unsupported methods return structured404/405 envelopes; host/CORS/protocol-level denials can be framework responses outside the analysis contract. Authentication is intentionally absent for the loopback-only service.
+
+Request deadline includes queue wait. A timeout does not free the native worker immediately. Browser AbortController cancels the HTTP wait; queued jobs are skipped and a running result is discarded. There are no persisted async jobs, cancellation IDs or batch endpoint in v1. The future UI should check readiness, display pending state, handle429/backoff and distinguish timeout from model fallback. Never retry aggressively while the worker is busy.
+
+The inference service defaults to8766; Annotation Studio retains8765. Suspect spans can disagree with the fused response decision. Processing duration and queue wait are reported separately. OpenAPI JSON is available offline; default Swagger UI assets may require browser CDN access.

@@ -1,0 +1,11 @@
+{
+  "id": "C17",
+  "title": "Input withholding diagnostic",
+  "category": "ablations",
+  "caption": "Same 60 pilot_dev responses; altered inputs are not a missing-evidence runtime test.",
+  "sources": "wp3_4/reports/input_ablations.json",
+  "png": "figures/ablations/C17_input_withholding_diagnostic.png",
+  "pdf": "figures/ablations/C17_input_withholding_diagnostic.pdf",
+  "svg": "figures/ablations/C17_input_withholding_diagnostic.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

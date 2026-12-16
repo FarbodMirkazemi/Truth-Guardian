@@ -1,0 +1,13 @@
+run,base,mode,task,lr,token_weight,total_parameters,trainable_parameters,rank,steps_target,seed,max_tokens,actual_steps,train_rows,best_recorded_dev_f1
+final_multitask,modernbert_base,lora,multitask,0.0002,1.0,149831428,817156,8.0,4095,20261213,3072,2200,8189,0.7783783783783784
+final_response,modernbert_base,partial,response,2e-05,0.5,149020420,20065538,,4095,20261213,3072,2400,8189,0.7932960893854749
+final_token,modernbert_base,full,token,1e-05,0.5,149020420,149015810,,4079,20261213,3072,2050,8158,0.8044692737430168
+pilot_multitask_large_partial,modernbert_large,partial,multitask,2e-05,0.5,394789892,49038340,,200,20261213,3072,200,8189,0.7195121951219512
+pilot_multitask_lora,modernbert_base,lora,multitask,0.0002,1.0,149831428,817156,8.0,200,20261213,3072,200,8189,0.7263157894736842
+pilot_multitask_partial,modernbert_base,partial,multitask,2e-05,0.5,149020420,20067076,,200,20261213,3072,200,8189,0.6993865030674846
+pilot_multitask_partial_hard,modernbert_base,partial,multitask,2e-05,0.5,149020420,20067076,,200,20261213,3072,200,8189,0.6810810810810811
+pilot_multitask_partial_lambda1,modernbert_base,partial,multitask,2e-05,1.0,149020420,20067076,,200,20261213,3072,200,8189,0.6832298136645962
+pilot_response_full,modernbert_base,full,response,1e-05,0.5,149020420,149018882,,200,20261213,3072,200,8189,0.691358024691358
+pilot_response_partial,modernbert_base,partial,response,2e-05,0.5,149020420,20065538,,200,20261213,3072,200,8189,0.703030303030303
+pilot_token_full,modernbert_base,full,token,1e-05,0.5,149020420,149015810,,200,20261213,3072,200,8158,0.7218934911242604
+pilot_token_partial,modernbert_base,partial,token,2e-05,0.5,149020420,20062466,,200,20261213,3072,200,8158,0.6764705882352942

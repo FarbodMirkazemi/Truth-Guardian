@@ -1,0 +1,7 @@
+generator,correct,false_negative,false_positive
+gpt-3.5-turbo-0613,399,23,18
+gpt-4-0613,408,18,23
+llama-2-13b-chat,381,28,41
+llama-2-70b-chat,376,20,53
+llama-2-7b-chat,362,44,44
+mistral-7B-instruct,362,43,29

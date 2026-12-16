@@ -1,0 +1,11 @@
+{
+  "id": "C03",
+  "title": "Response length",
+  "category": "datasets",
+  "caption": "Descriptive frozen-corpus distribution; logarithmic response-count axis.",
+  "sources": "wp3_4/data/response_training.parquet",
+  "png": "figures/datasets/C03_response_length.png",
+  "pdf": "figures/datasets/C03_response_length.pdf",
+  "svg": "figures/datasets/C03_response_length.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

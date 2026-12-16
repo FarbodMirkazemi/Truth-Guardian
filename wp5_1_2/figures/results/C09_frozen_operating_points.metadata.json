@@ -1,0 +1,11 @@
+{
+  "id": "C09",
+  "title": "Frozen operating points",
+  "category": "results",
+  "caption": "Positive class is hallucination; thresholds differ across model families.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/results/C09_frozen_operating_points.png",
+  "pdf": "figures/results/C09_frozen_operating_points.pdf",
+  "svg": "figures/results/C09_frozen_operating_points.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

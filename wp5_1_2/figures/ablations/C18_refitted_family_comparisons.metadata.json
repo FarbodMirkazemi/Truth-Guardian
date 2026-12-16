@@ -1,0 +1,11 @@
+{
+  "id": "C18",
+  "title": "Refitted family comparisons",
+  "category": "ablations",
+  "caption": "Families were refitted and thresholded; these are not causal single-feature removal estimates.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/ablations/C18_refitted_family_comparisons.png",
+  "pdf": "figures/ablations/C18_refitted_family_comparisons.pdf",
+  "svg": "figures/ablations/C18_refitted_family_comparisons.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

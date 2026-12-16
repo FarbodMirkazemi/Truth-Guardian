@@ -1,0 +1,11 @@
+{
+  "id": "C08",
+  "title": "Historical Test F1 comparison",
+  "category": "results",
+  "caption": "Same 2,672 responses. Final fusion is not an independent unbiased test estimate.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/results/C08_historical_test_f1_comparison.png",
+  "pdf": "figures/results/C08_historical_test_f1_comparison.pdf",
+  "svg": "figures/results/C08_historical_test_f1_comparison.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

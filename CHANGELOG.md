@@ -1,0 +1,9 @@
+# Changelog
+
+## 1.0.1-competition — owner-review candidate
+
+Integrates approved K12 branding into the existing shared header and metadata with font-independent approved exports; adds favicon/app icons and narrow-screen variant. Prepares a clean source snapshot, scientific documentation, artifact import instructions, lightweight CI and separate submission archives. The frozen model, threshold, score transforms, backend/API semantics and historical results are unchanged. Public license, redistribution rights and administrative submission remain owner gates. No final release tag or external publication was created.
+
+## 1.0.0-competition
+
+Preserved original engineering release at cfe9415fb6cfac369f32058f503f98a30f04b245. Its annotated tag and verified application ZIP are unchanged.

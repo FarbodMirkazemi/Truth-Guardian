@@ -1,0 +1,26 @@
+name: Lightweight source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Truth-Guardian-Frontend/package-lock.json
+      - run: python -I -m pip install -r requirements-ci.txt
+      - run: npm.cmd --prefix Truth-Guardian-Frontend ci --no-audit --no-fund
+      - run: npm.cmd --prefix Truth-Guardian-Frontend test
+      - run: python -I scripts/validate_repository.py
+      - run: python -I -m unittest discover -s tests -v
+      - run: python -I scripts/run_lightweight_backend_tests.py
+      - run: python -I -m unittest discover -s wp4_4_5/tests -v
+# Full build/inference requires owner-authorized exact external resources.
+# No model downloads, secrets, fabricated fixture substitutes or hosted-pass badge.

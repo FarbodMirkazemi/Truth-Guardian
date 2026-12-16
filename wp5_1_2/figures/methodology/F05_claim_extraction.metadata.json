@@ -1,0 +1,11 @@
+{
+  "id": "F05",
+  "title": "Claim extraction",
+  "category": "methodology",
+  "caption": "Claim extraction. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_handoff/previous_work/wp2_1/src/extraction.py",
+  "png": "figures/methodology/F05_claim_extraction.png",
+  "pdf": "figures/methodology/F05_claim_extraction.pdf",
+  "svg": "figures/methodology/F05_claim_extraction.svg",
+  "editable_source": "figures/methodology/F05_claim_extraction.dot"
+}

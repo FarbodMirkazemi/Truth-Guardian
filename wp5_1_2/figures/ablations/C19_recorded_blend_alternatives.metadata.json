@@ -1,0 +1,11 @@
+{
+  "id": "C19",
+  "title": "Recorded blend alternatives",
+  "category": "ablations",
+  "caption": "Each blend uses its own recorded frozen threshold; historical cohort n=2,672.",
+  "sources": "wp3_5/model_comparison.csv",
+  "png": "figures/ablations/C19_recorded_blend_alternatives.png",
+  "pdf": "figures/ablations/C19_recorded_blend_alternatives.pdf",
+  "svg": "figures/ablations/C19_recorded_blend_alternatives.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

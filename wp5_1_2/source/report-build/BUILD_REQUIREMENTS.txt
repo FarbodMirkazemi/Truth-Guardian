@@ -1,0 +1,14 @@
+# Supplemental packages installed only into wp5_1_2/internal/build-deps
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+PyMuPDF==2.2.0
+pypandoc_binary==1.17
+pyparsing==3.3.4
+# Provided by bundled Python: python-docx, ReportLab, pandas, NumPy, Pillow,
+# pypdf, lxml, python-dateutil. See BUILD_ENVIRONMENT.json for actual versions.
+# Native tools: Pandoc 3.9 (pypandoc_binary), Graphviz dot, Tectonic, Word COM.
+# Scientific analysis uses preserved release_env: pyarrow21, sklearn1.7.2,
+# scipy1.16.2, pandas2.3.2, NumPy2.4.2. No training/inference imports required.

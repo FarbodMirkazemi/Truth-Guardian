@@ -1,0 +1,11 @@
+{
+  "id": "F16",
+  "title": "Request sequence",
+  "category": "system",
+  "caption": "Request sequence. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp4_1/src/truth_guardian_service/app.py; Truth-Guardian-Frontend/lib/proxy.mjs",
+  "png": "figures/system/F16_request_sequence.png",
+  "pdf": "figures/system/F16_request_sequence.pdf",
+  "svg": "figures/system/F16_request_sequence.svg",
+  "editable_source": "figures/system/F16_request_sequence.dot"
+}

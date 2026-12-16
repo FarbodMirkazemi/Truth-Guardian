@@ -1,0 +1,11 @@
+{
+  "id": "F11",
+  "title": "Final score fusion",
+  "category": "architecture",
+  "caption": "Final score fusion. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_6/comprehensive_evaluation.py",
+  "png": "figures/architecture/F11_final_score_fusion.png",
+  "pdf": "figures/architecture/F11_final_score_fusion.pdf",
+  "svg": "figures/architecture/F11_final_score_fusion.svg",
+  "editable_source": "figures/architecture/F11_final_score_fusion.dot"
+}

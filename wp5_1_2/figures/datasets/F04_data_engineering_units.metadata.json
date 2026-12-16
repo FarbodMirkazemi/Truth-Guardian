@@ -1,0 +1,11 @@
+{
+  "id": "F04",
+  "title": "Data engineering units",
+  "category": "datasets",
+  "caption": "Data engineering units. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp1/reports/generated/test_execution.json",
+  "png": "figures/datasets/F04_data_engineering_units.png",
+  "pdf": "figures/datasets/F04_data_engineering_units.pdf",
+  "svg": "figures/datasets/F04_data_engineering_units.svg",
+  "editable_source": "figures/datasets/F04_data_engineering_units.dot"
+}

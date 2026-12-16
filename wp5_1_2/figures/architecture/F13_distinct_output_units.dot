@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="One response and supplied evidence"];
+n1 [label="Claim objects and NLI explanation"];
+n2 [label="Token offsets and localized spans"];
+n3 [label="Response-level fusion decision"];
+n4 [label="Keep these units separate in evaluation"];
+n0 -> n1;
+n0 -> n2;
+n0 -> n3;
+n1 -> n4;
+n2 -> n4;
+n3 -> n4;
+}

@@ -1,0 +1,11 @@
+{
+  "id": "C15",
+  "title": "Descriptive threshold sensitivity",
+  "category": "results",
+  "caption": "Retrospective Test plot, never used to choose or alter the frozen threshold.",
+  "sources": "wp3_4/predictions/all_policy_evaluation.parquet",
+  "png": "figures/results/C15_descriptive_threshold_sensitivity.png",
+  "pdf": "figures/results/C15_descriptive_threshold_sensitivity.pdf",
+  "svg": "figures/results/C15_descriptive_threshold_sensitivity.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

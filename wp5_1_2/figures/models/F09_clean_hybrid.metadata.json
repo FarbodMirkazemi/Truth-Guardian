@@ -1,0 +1,11 @@
+{
+  "id": "F09",
+  "title": "Clean Hybrid",
+  "category": "models",
+  "caption": "Clean Hybrid. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_4/configs/policies.v1.json; wp3_4/src/truth_guardian_wp34/model.py",
+  "png": "figures/models/F09_clean_hybrid.png",
+  "pdf": "figures/models/F09_clean_hybrid.pdf",
+  "svg": "figures/models/F09_clean_hybrid.svg",
+  "editable_source": "figures/models/F09_clean_hybrid.dot"
+}

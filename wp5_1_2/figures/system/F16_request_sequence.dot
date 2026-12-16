@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="Browser sends analysis through Next.js proxy"];
+n1 [label="FastAPI validates and queues work"];
+n2 [label="HTTP handler awaits internal future"];
+n3 [label="Worker computes scores and explanations"];
+n4 [label="Future delivers result; request returns JSON"];
+n5 [label="Browser renders result; disconnect suppresses delivery"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n5;
+}

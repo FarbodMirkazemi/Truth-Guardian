@@ -1,0 +1,8 @@
+Resource,Actual unit/count,Role,Label provenance
+RAGTruth frozen,17722 responses,Fit/development/historical evaluation,Original dataset human
+WP2.1 local synthesis,4320 fit + 1080 dev pairs,NLI adaptation,Programmatic synthetic
+SNLI local subset,5100 NLI pairs,WP3.3 adaptation,Original dataset human
+RAG-derived silver v2,13254 pairs,WP3.3 silver supervision,Programmatic silver
+VitaminC diagnostic,300 NLI pairs,Post-lock diagnostic only,Dataset-provided labels
+RAGBench TechQA,314 responses,External diagnostic only,Provider-generated adherence
+AI240,240 annotation records,Excluded from model training,Project automated

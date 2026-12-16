@@ -1,0 +1,9 @@
+split,role,responses,positive,source_groups
+test,test,2693,943,450
+train,backbone_dev,598,276,100
+train,calibration,1245,540,208
+train,fit,8189,3687,1370
+train,internal_holdout,1653,724,277
+train,pilot_dev,599,262,100
+train,threshold,1241,557,208
+val,val,1504,675,251

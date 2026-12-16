@@ -1,0 +1,5 @@
+# Security and privacy scope
+
+Verified scope is a prepared local Windows workstation. Bind only loopback; do not expose these services to the internet. Host/origin rules, constrained proxy, bounded inputs/queue, sanitized public errors, memory-only result state and frozen asset hashes are implemented. They are not an operating-system sandbox or an unlimited availability guarantee. Native inference may continue after client cancellation, and memory exhaustion can terminate execution.
+
+Do not analyze confidential documents without authorization. Review local runtime logs before sharing. Keep keys, private environments, datasets and weights out of Git. The source archive contains only safe example configuration; external asset import is explicit and hash checked. Joblib artifacts must come only from the authorized exact handoff. No analytics, external model API or tracking was added. Report a suspected issue privately to the repository owner through the eventual repository's private reporting channel; no unverified email/contact is supplied here.

@@ -1,0 +1,11 @@
+{
+  "id": "C02",
+  "title": "Class distribution",
+  "category": "datasets",
+  "caption": "All 17,722 frozen responses; positive means hallucination.",
+  "sources": "wp3_4/data/response_training.parquet",
+  "png": "figures/datasets/C02_class_distribution.png",
+  "pdf": "figures/datasets/C02_class_distribution.pdf",
+  "svg": "figures/datasets/C02_class_distribution.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

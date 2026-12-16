@@ -1,0 +1,11 @@
+{
+  "id": "F01",
+  "title": "Research overview",
+  "category": "methodology",
+  "caption": "Research overview. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/methodology/F01_research_overview.png",
+  "pdf": "figures/methodology/F01_research_overview.pdf",
+  "svg": "figures/methodology/F01_research_overview.svg",
+  "editable_source": "figures/methodology/F01_research_overview.dot"
+}

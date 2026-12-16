@@ -1,0 +1,11 @@
+{
+  "id": "C04",
+  "title": "Enhanced extraction units",
+  "category": "datasets",
+  "caption": "WP3.2 segmentation units; these differ from original WP1 extraction counts.",
+  "sources": "wp3_2/artifacts/test_features.parquet",
+  "png": "figures/datasets/C04_enhanced_extraction_units.png",
+  "pdf": "figures/datasets/C04_enhanced_extraction_units.pdf",
+  "svg": "figures/datasets/C04_enhanced_extraction_units.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

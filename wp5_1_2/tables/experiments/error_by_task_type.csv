@@ -1,0 +1,4 @@
+task_type,correct,false_negative,false_positive
+Data2txt,770,41,89
+QA,767,35,70
+Summary,751,100,49

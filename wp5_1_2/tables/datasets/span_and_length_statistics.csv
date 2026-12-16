@@ -1,0 +1,4 @@
+split,responses,positive_responses,annotated_spans,conflict_spans,baseless_spans,median_response_words,p95_response_words,median_context_words
+train,13525,6046,11476,4361,7115,125.0,235.0,318.0
+val,1504,675,1280,529,751,126.0,233.8499999999999,317.0
+test,2693,943,1533,635,898,120.0,231.0,314.0

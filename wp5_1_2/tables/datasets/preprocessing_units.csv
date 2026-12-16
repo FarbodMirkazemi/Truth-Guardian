@@ -1,0 +1,4 @@
+split,responses,chunks,claims,checkable,uncertain,checkable_without_evidence,nli_over_budget
+train,13525,121040,110221,101882,81781,0,28912
+val,1504,13440,12379,11423,9135,0,3191
+test,2693,23628,20838,19350,15359,0,5487

@@ -1,0 +1,11 @@
+{
+  "id": "F12",
+  "title": "Inference windows",
+  "category": "architecture",
+  "caption": "Inference windows. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_4/src/truth_guardian_wp34",
+  "png": "figures/architecture/F12_inference_windows.png",
+  "pdf": "figures/architecture/F12_inference_windows.pdf",
+  "svg": "figures/architecture/F12_inference_windows.svg",
+  "editable_source": "figures/architecture/F12_inference_windows.dot"
+}

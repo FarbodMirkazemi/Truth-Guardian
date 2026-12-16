@@ -1,0 +1,131 @@
+{
+  "analysis_id": "f9496adba7934d5aaf0d21c766c27334",
+  "schema_version": "truth-guardian-api/1.0",
+  "status": "completed",
+  "label": "hallucination_not_detected",
+  "decision": 0,
+  "score": 0.4148686870514665,
+  "threshold": 0.502388896556772,
+  "score_semantics": "Uncalibrated equal-weight fusion score; not a validated probability.",
+  "calibrated_probability": null,
+  "model_version": "wp3.6_equal_weight_fusion",
+  "original_response": "The Neral museum has 23 halls.",
+  "component_scores": {
+    "lettuce_large": 0.6391782164573669,
+    "clean_hybrid": 0.1905591576455661
+  },
+  "spans": [
+    {
+      "start": 3,
+      "end": 9,
+      "start_utf16": 3,
+      "end_utf16": 9,
+      "text": " Neral",
+      "score": 0.5379694104194641
+    },
+    {
+      "start": 16,
+      "end": 29,
+      "start_utf16": 16,
+      "end_utf16": 29,
+      "text": " has 23 halls",
+      "score": 0.6391782164573669
+    }
+  ],
+  "offset_convention": "Python Unicode code points, end exclusive; UTF-16 offsets also supplied. Text is not normalized.",
+  "claims": [
+    {
+      "claim_id": "f9496adba7934d5aaf0d21c766c27334_enh_c0",
+      "claim_text": "The Neral museum has 23 halls.",
+      "contextualized_text": "The Neral museum has 23 halls.",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "text": "The Neral museum has 23 halls.",
+          "utf16_start": 0,
+          "utf16_end": 30
+        }
+      ],
+      "is_checkable": true,
+      "extraction_uncertainty": [],
+      "operational_state": "provisional",
+      "verdict": "supported",
+      "confidence": 0.9977768361568451,
+      "confidence_semantics": "uncalibrated evidence-level NLI score; not probability of claim correctness",
+      "risk_score": 0.0022231638431549072,
+      "risk_score_semantics": "raw operational score;not factual correctness probability",
+      "evidence": [
+        {
+          "candidate_id": "df7cebc18f8801d8190ec0c35e966ffc3f5b1b1b10df94423eae3c5c22e87365",
+          "document_evidence_ids": [
+            "f9496adba7934d5aaf0d21c766c27334_d0_k0"
+          ],
+          "text": "The Neral museum has 23 halls.",
+          "source_offsets": [
+            {
+              "evidence_id": "f9496adba7934d5aaf0d21c766c27334_d0_k0",
+              "source_id": "0",
+              "start": 0,
+              "end": 30,
+              "field_path": ""
+            }
+          ],
+          "retrieval": {
+            "rank": 1,
+            "score": 1.1507282898071234,
+            "method": "bm25"
+          },
+          "roles": [
+            "max_entailment",
+            "max_contradiction",
+            "max_weighted_contradiction"
+          ],
+          "operational_contradiction_weight": 1.0,
+          "nli_scores": {
+            "entailment_score": 0.9977768361568451,
+            "contradiction_score": 0.00035273112007416785,
+            "neutral_score": 0.0018703832756727934
+          },
+          "model_scores": {
+            "enhanced_base": {
+              "entailment_score": 0.9968546032905579,
+              "contradiction_score": 0.0005158665589988232,
+              "neutral_score": 0.002629573456943035
+            },
+            "enhanced_large": {
+              "entailment_score": 0.9986990690231323,
+              "contradiction_score": 0.00018959568114951253,
+              "neutral_score": 0.0011111930944025517
+            }
+          }
+        }
+      ],
+      "explanation": "Strongest retrieved evidence provisionally entails this claim.",
+      "candidate_count": 1,
+      "valid_candidate_count": 1,
+      "conflicting_evidence": false
+    }
+  ],
+  "evidence": [
+    {
+      "doc_id": "0",
+      "sha256": "6ce042fc8a79ab92e2b88c5bb68da908451aedf6ecb7f961346827198696950d"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "exposure_limitation",
+      "message": "Historical evaluation is exposure affected; independent human-verified generalization is unestablished."
+    }
+  ],
+  "abstention_reasons": [],
+  "duration_seconds": 12.054021600000851,
+  "queue_wait_seconds": 0.00019009999959962443,
+  "device": "cpu",
+  "policy_sha256": "d0cc28117e1688c0fb40b75b436c1e8600e94eb5e0829e7451d2b2c4b68c8edb",
+  "limitations": [
+    "Historical evaluation is exposure affected; independent human-verified generalization is unestablished.",
+    "Spans are Lettuce localization; claim evidence assessments are distinct from response fusion."
+  ]
+}

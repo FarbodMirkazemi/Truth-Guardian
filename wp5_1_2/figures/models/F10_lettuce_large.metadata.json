@@ -1,0 +1,11 @@
+{
+  "id": "F10",
+  "title": "Lettuce Large",
+  "category": "models",
+  "caption": "Lettuce Large. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_4/reports/lettuce_large_parameters.json",
+  "png": "figures/models/F10_lettuce_large.png",
+  "pdf": "figures/models/F10_lettuce_large.pdf",
+  "svg": "figures/models/F10_lettuce_large.svg",
+  "editable_source": "figures/models/F10_lettuce_large.dot"
+}

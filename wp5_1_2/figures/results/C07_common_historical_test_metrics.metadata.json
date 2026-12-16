@@ -1,0 +1,11 @@
+{
+  "id": "C07",
+  "title": "Common historical Test metrics",
+  "category": "results",
+  "caption": "Shared scored cohort n=2,672 of 2,693 assigned; own frozen thresholds; historical exposure applies.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/results/C07_common_historical_test_metrics.png",
+  "pdf": "figures/results/C07_common_historical_test_metrics.pdf",
+  "svg": "figures/results/C07_common_historical_test_metrics.svg",
+  "editable_source": "source/visualization-scripts/refine_dense_figures.py"
+}

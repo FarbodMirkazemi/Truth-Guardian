@@ -1,0 +1,7 @@
+Measure,Unit,Threshold,Meaning
+Accuracy,Response,Fixed,Fraction of labels matched
+Hallucination F1,Response,Fixed,Positive precision/recall harmonic mean
+Macro F1,Response,Fixed,Equal mean of class F1
+AUROC,Response score,Across cutoffs,Positive/negative ranking
+AP,Response score,Across cutoffs,Recall-increment weighted precision
+Coverage,Response,Scoring eligibility,Scored divided by assigned

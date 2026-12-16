@@ -1,0 +1,11 @@
+{
+  "id": "C13",
+  "title": "Final fusion confusion matrix",
+  "category": "results",
+  "caption": "TN=1,521, FP=208, FN=176, TP=767; n=2,672.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/results/C13_final_fusion_confusion_matrix.png",
+  "pdf": "figures/results/C13_final_fusion_confusion_matrix.pdf",
+  "svg": "figures/results/C13_final_fusion_confusion_matrix.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

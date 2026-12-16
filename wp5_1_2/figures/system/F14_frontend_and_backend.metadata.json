@@ -1,0 +1,11 @@
+{
+  "id": "F14",
+  "title": "Frontend and backend",
+  "category": "system",
+  "caption": "Frontend and backend. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp4_6",
+  "png": "figures/system/F14_frontend_and_backend.png",
+  "pdf": "figures/system/F14_frontend_and_backend.pdf",
+  "svg": "figures/system/F14_frontend_and_backend.svg",
+  "editable_source": "figures/system/F14_frontend_and_backend.dot"
+}

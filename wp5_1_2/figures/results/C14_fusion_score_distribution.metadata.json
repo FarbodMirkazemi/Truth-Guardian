@@ -1,0 +1,11 @@
+{
+  "id": "C14",
+  "title": "Fusion score distribution",
+  "category": "results",
+  "caption": "Score overlap makes some false positives and false negatives unavoidable at this operating point.",
+  "sources": "wp3_4/predictions/all_policy_evaluation.parquet",
+  "png": "figures/results/C14_fusion_score_distribution.png",
+  "pdf": "figures/results/C14_fusion_score_distribution.pdf",
+  "svg": "figures/results/C14_fusion_score_distribution.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

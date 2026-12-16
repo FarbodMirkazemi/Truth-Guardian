@@ -1,0 +1,11 @@
+{
+  "id": "C16",
+  "title": "Component complementarity",
+  "category": "results",
+  "caption": "Each point is a response. Scatter is descriptive, not evidence of independent component errors.",
+  "sources": "wp3_4/predictions/all_policy_evaluation.parquet",
+  "png": "figures/results/C16_component_complementarity.png",
+  "pdf": "figures/results/C16_component_complementarity.pdf",
+  "svg": "figures/results/C16_component_complementarity.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

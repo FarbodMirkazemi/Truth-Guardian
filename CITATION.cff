@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Truth Guardian: Evidence-Relative Hallucination Detection with Specialized Encoders, Natural Language Inference and Score Fusion"
+type: software
+version: 1.0.1-competition
+date-released: 2026-12-16
+authors:
+  - family-names: "Mirkazemi"
+    given-names: "Seyed Farbod"
+  - family-names: "Pourelm Langroudi"
+    given-names: "Atiye"
+  - family-names: "Adib Basmenj"
+    given-names: "Niusha"
+repository-code: "https://github.com/FarbodMirkazemi/Truth-Guardian"
+url: "https://github.com/FarbodMirkazemi/Truth-Guardian"
+abstract: "Evidence-relative hallucination detection using specialized encoders, natural language inference, and ensemble score fusion."
+keywords:
+  - artificial intelligence
+  - machine learning
+  - deep learning
+  - hallucination detection
+  - natural language processing
+  - natural language inference
+  - evidence grounding
+  - ensemble learning

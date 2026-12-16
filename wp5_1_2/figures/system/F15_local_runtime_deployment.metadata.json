@@ -1,0 +1,11 @@
+{
+  "id": "F15",
+  "title": "Local runtime deployment",
+  "category": "system",
+  "caption": "Local runtime deployment. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp4_6/SHA256SUMS.txt",
+  "png": "figures/system/F15_local_runtime_deployment.png",
+  "pdf": "figures/system/F15_local_runtime_deployment.pdf",
+  "svg": "figures/system/F15_local_runtime_deployment.svg",
+  "editable_source": "figures/system/F15_local_runtime_deployment.dot"
+}

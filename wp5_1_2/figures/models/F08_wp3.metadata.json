@@ -1,0 +1,11 @@
+{
+  "id": "F08",
+  "title": "WP3.1 baseline",
+  "category": "models",
+  "caption": "WP3.1 baseline. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_1/src/truth_guardian_wp3/scoring.py",
+  "png": "figures/models/F08_wp3.png",
+  "pdf": "figures/models/F08_wp3.pdf",
+  "svg": "figures/models/F08_wp3.svg",
+  "editable_source": "figures/models/F08_wp3.dot"
+}

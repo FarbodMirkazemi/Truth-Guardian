@@ -1,0 +1,11 @@
+{
+  "id": "C24",
+  "title": "External domain diagnostic",
+  "category": "results",
+  "caption": "RAGBench TechQA n=314 with provider-generated adherence labels; not independent human validation.",
+  "sources": "wp3_4/reports/external_eval_acquisition.json",
+  "png": "figures/results/C24_external_domain_diagnostic.png",
+  "pdf": "figures/results/C24_external_domain_diagnostic.pdf",
+  "svg": "figures/results/C24_external_domain_diagnostic.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}

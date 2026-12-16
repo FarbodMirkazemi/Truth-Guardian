@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="17,790 original RAGTruth responses"];
+n1 [label="Exact context / answer deduplication\n68 duplicates removed"];
+n2 [label="17,722 frozen responses\nSchema, labels and source mappings"];
+n3 [label="WP1 claim and evidence processing"];
+n4 [label="158,108 evidence chunks"];
+n5 [label="143,438 candidate claims"];
+n6 [label="132,655 checkable claims"];
+n7 [label="WP3.4 answer-span reconstruction\n56 excluded from span supervision only"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n3 -> n5;
+n5 -> n6;
+n2 -> n7;
+}

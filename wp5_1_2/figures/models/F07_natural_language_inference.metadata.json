@@ -1,0 +1,11 @@
+{
+  "id": "F07",
+  "title": "Natural language inference",
+  "category": "models",
+  "caption": "Natural language inference. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_handoff/previous_work/wp2_1/src/model.py",
+  "png": "figures/models/F07_natural_language_inference.png",
+  "pdf": "figures/models/F07_natural_language_inference.pdf",
+  "svg": "figures/models/F07_natural_language_inference.svg",
+  "editable_source": "figures/models/F07_natural_language_inference.dot"
+}

@@ -1,0 +1,327 @@
+{
+  "rows": 53,
+  "numeric_metric_columns_per_row": 27,
+  "metric_cells": 1431,
+  "all_match_to_absolute_tolerance": 1e-10,
+  "checks": [
+    {
+      "population": "internal_holdout",
+      "candidate": "clean_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "exposed_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "no_nli",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "nli_only",
+      "metric_columns": 27,
+      "maximum_absolute_error": 9.020562075079397e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "no_numeric",
+      "metric_columns": 27,
+      "maximum_absolute_error": 7.632783294297951e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "final_response",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "final_token",
+      "metric_columns": 27,
+      "maximum_absolute_error": 6.938893903907228e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "final_multitask",
+      "metric_columns": 27,
+      "maximum_absolute_error": 6.938893903907228e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "lettuce_base",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "lettuce_large",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "wp31",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "wp32",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "wp33",
+      "metric_columns": 27,
+      "maximum_absolute_error": 9.020562075079397e-17
+    },
+    {
+      "population": "internal_holdout",
+      "candidate": "equal_weight_fusion",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "val",
+      "candidate": "clean_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "exposed_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "val",
+      "candidate": "no_nli",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "nli_only",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "val",
+      "candidate": "no_numeric",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "final_response",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "final_token",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "final_multitask",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "lettuce_base",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "val",
+      "candidate": "lettuce_large",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "val",
+      "candidate": "wp31",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "val",
+      "candidate": "wp32",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "wp33",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "val",
+      "candidate": "equal_weight_fusion",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "test",
+      "candidate": "clean_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "population": "test",
+      "candidate": "exposed_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "test",
+      "candidate": "no_nli",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "test",
+      "candidate": "nli_only",
+      "metric_columns": 27,
+      "maximum_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "population": "test",
+      "candidate": "no_numeric",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "test",
+      "candidate": "final_response",
+      "metric_columns": 27,
+      "maximum_absolute_error": 6.938893903907228e-17
+    },
+    {
+      "population": "test",
+      "candidate": "final_token",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "test",
+      "candidate": "final_multitask",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "test",
+      "candidate": "lettuce_base",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "test",
+      "candidate": "lettuce_large",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "test",
+      "candidate": "wp31",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "test",
+      "candidate": "wp32",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "test",
+      "candidate": "wp33",
+      "metric_columns": 27,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "population": "test",
+      "candidate": "equal_weight_fusion",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "external",
+      "candidate": "clean_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "external",
+      "candidate": "exposed_hybrid",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "external",
+      "candidate": "no_nli",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "external",
+      "candidate": "nli_only",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "external",
+      "candidate": "no_numeric",
+      "metric_columns": 27,
+      "maximum_absolute_error": 8.326672684688674e-17
+    },
+    {
+      "population": "external",
+      "candidate": "final_response",
+      "metric_columns": 27,
+      "maximum_absolute_error": 6.938893903907228e-17
+    },
+    {
+      "population": "external",
+      "candidate": "final_token",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "external",
+      "candidate": "final_multitask",
+      "metric_columns": 27,
+      "maximum_absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "population": "external",
+      "candidate": "lettuce_base",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    },
+    {
+      "population": "external",
+      "candidate": "lettuce_large",
+      "metric_columns": 27,
+      "maximum_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "population": "external",
+      "candidate": "equal_weight_fusion",
+      "metric_columns": 27,
+      "maximum_absolute_error": 5.551115123125783e-17
+    }
+  ],
+  "no_new_inference_fitting_or_selection": true
+}

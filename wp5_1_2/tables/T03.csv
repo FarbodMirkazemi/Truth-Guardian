@@ -1,0 +1,7 @@
+Component,Logical parameters,Locally trainable
+final_response,149020420,20065538.0
+final_token,149020420,149015810.0
+final_multitask,149831428,817156.0
+legacy_nli_base,184424451,
+legacy_nli_large,435064835,
+lettuce_large,395833346,0.0

@@ -1,0 +1,4 @@
+Run,Adaptation,Encoder LR,Fit rows,Updates,Target
+final_response,partial,2e-05,8189,2400,4095
+final_token,full,1e-05,8158,2050,4079
+final_multitask,lora,0.0002,8189,2200,4095

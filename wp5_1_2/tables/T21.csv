@@ -1,0 +1,4 @@
+ID,Observed outcome,Evidence type,Interpretation status
+9078,"False positive, 0.502663",Attributes plus reviews,Fragmented support mechanism is hypothetical
+2738,"False positive, 0.503064",Long event narrative,Benchmark disagreement retained
+11289,"False negative, 0.498908",Structured attributes and reviews,"Gold subtle unsupported qualifier at [0,38)"

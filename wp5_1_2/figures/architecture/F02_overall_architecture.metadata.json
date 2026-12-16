@@ -1,0 +1,11 @@
+{
+  "id": "F02",
+  "title": "Overall architecture",
+  "category": "architecture",
+  "caption": "Overall architecture. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp3_6/comprehensive_evaluation.py",
+  "png": "figures/architecture/F02_overall_architecture.png",
+  "pdf": "figures/architecture/F02_overall_architecture.pdf",
+  "svg": "figures/architecture/F02_overall_architecture.svg",
+  "editable_source": "figures/architecture/F02_overall_architecture.dot"
+}

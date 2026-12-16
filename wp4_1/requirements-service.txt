@@ -1,0 +1,7 @@
+fastapi==0.131.0
+starlette==0.52.1
+pydantic==2.12.5
+uvicorn==0.41.0
+httpx==0.28.1
+filelock==3.19.1
+# Model dependencies remain pinned in ../wp3_6/runtime_requirements.txt

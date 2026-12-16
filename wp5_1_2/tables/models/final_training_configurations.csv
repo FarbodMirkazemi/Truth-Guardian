@@ -1,0 +1,4 @@
+name,base,mode,task,lr,token_weight,epochs,steps_target,total_parameters,trainable_parameters,rank,effective_batch,micro_batch,max_tokens,precision,seed,steps_completed,stop_reason,train_rows,actual_full_train_source_groups,best_response_validation_f1,peak_vram_bytes
+final_response,modernbert_base,partial,response,2e-05,0.5,2,4095,149020420,20065538,,4,1,3072,"FP32 parameters, CUDA bfloat16 autocast; no GradScaler",20261213,2400,six_checkpoint_early_stopping,8189,1370,0.7932960893854749,1080497664
+final_token,modernbert_base,full,token,1e-05,0.5,2,4079,149020420,149015810,,4,1,3072,"FP32 parameters, CUDA bfloat16 autocast; no GradScaler",20261213,2050,six_checkpoint_early_stopping,8158,1367,0.8044692737430168,3010972672
+final_multitask,modernbert_base,lora,multitask,0.0002,1.0,2,4095,149831428,817156,8.0,4,1,3072,"FP32 parameters, CUDA bfloat16 autocast; no GradScaler",20261213,2200,six_checkpoint_early_stopping,8189,1370,0.7783783783783784,966560256

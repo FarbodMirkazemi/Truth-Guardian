@@ -1,0 +1,11 @@
+{
+  "id": "C12",
+  "title": "Confusion matrices",
+  "category": "results",
+  "caption": "Rows actual; columns predicted; positive hallucination; shared historical Test cohort.",
+  "sources": "wp3_6/WP3_6_MODEL_COMPARISON.csv",
+  "png": "figures/results/C12_confusion_matrices.png",
+  "pdf": "figures/results/C12_confusion_matrices.pdf",
+  "svg": "figures/results/C12_confusion_matrices.svg",
+  "editable_source": "source/visualization-scripts/refine_dense_figures.py"
+}

@@ -1,0 +1,5 @@
+# API reference
+
+GET /api/v1/health reports process liveness. GET /api/v1/ready reports model initialization and loaded-component status. GET /api/v1/model identifies the frozen policy. POST /api/v1/analyze accepts question, response and reference_context (string or ordered doc_id/text records). See wp4_1/API_CONTRACT.md and the machine-readable local /openapi.json for exact schemas.
+
+Successful results contain actual score/decision when scorable, threshold, model/device identity, original answer, claims/evidence, localized spans and explicit warnings. Missing evidence is insufficient_evidence, not a negative classification. Errors include invalid input, readiness failure, queue saturation, timeout, device/resource failure and artifact integrity failure. The browser uses only /api/guardian/{health,ready,model,analyze}. No job-status polling endpoint or answer-generation service exists. The request awaits the worker's internal future. Scores remain uncalibrated; offsets preserve the original answer with explicit UTF-16 mapping. Inputs/results remain memory-only.

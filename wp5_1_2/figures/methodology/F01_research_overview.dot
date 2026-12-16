@@ -1,0 +1,16 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.28,nodesep=.32,ranksep=.42];
+node [shape=box,style="rounded,filled",fontname="Arial",fontsize=15,margin=".18,.13",fillcolor="#f0e9fa",fontcolor="#30213f",color="#8053b1"];
+edge [color="#8053b1",arrowsize=.7,penwidth=1.5];
+n0 [label="Frozen data and provenance"];
+n1 [label="Claim and evidence analysis"];
+n2 [label="NLI and specialized encoders"];
+n3 [label="Controlled historical comparison"];
+n4 [label="Frozen fusion and local application"];
+n5 [label="Scientific limitations and handoff"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n5;
+}

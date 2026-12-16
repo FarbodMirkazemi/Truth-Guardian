@@ -1,0 +1,11 @@
+{
+  "id": "F13",
+  "title": "Distinct output units",
+  "category": "architecture",
+  "caption": "Distinct output units. Arrows denote implemented processing or artifact dependencies, not causal experimental effects.",
+  "sources": "wp4_1",
+  "png": "figures/architecture/F13_distinct_output_units.png",
+  "pdf": "figures/architecture/F13_distinct_output_units.pdf",
+  "svg": "figures/architecture/F13_distinct_output_units.svg",
+  "editable_source": "figures/architecture/F13_distinct_output_units.dot"
+}

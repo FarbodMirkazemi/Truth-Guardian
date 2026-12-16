@@ -1,0 +1,11 @@
+{
+  "id": "C21",
+  "title": "Matched local latency measurements",
+  "category": "performance",
+  "caption": "WP4.4\u20134.5 single-host campaign. Startup, warm requests and length fixtures are distinct measurements.",
+  "sources": "wp4_4_5",
+  "png": "figures/performance/C21_matched_local_latency_measurements.png",
+  "pdf": "figures/performance/C21_matched_local_latency_measurements.pdf",
+  "svg": "figures/performance/C21_matched_local_latency_measurements.svg",
+  "editable_source": "source/visualization-scripts/generate_figures.py"
+}
