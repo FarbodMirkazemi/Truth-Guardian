@@ -26,6 +26,321 @@
       "sha256": "d56cc6fce9df75841c47d4de942b315978bdf3d72141eb41000ab6ae57adae44"
     },
     {
+      "path": "CHANGELOG.md",
+      "bytes": 800,
+      "sha256": "da1398bacd3c55d88268209513afa7ff5066ece873b340b21741342571b1bd9a"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 957,
+      "sha256": "5ca1510f6202d35ddaf393b8f3e5e1544a77a46a11c1f53578ea13c3a5c178f7"
+    },
+    {
+      "path": "COMPETITION_SUBMISSION_CHECKLIST.md",
+      "bytes": 2359,
+      "sha256": "9005e64e2ab77099ac48342e38fc6a709c4d88757fb59275d8d24196c9c3b1b9"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 561,
+      "sha256": "d0fd03683cc7a55b9f448f3000e650283c0dca1d5c7a49b674c383eea028e633"
+    },
+    {
+      "path": "DATASET_AND_RESOURCE_GUIDE.md",
+      "bytes": 1193,
+      "sha256": "0535ca757cdafd08546b72d1b6c561433be593415de835ab7971b9c1d37c1e61"
+    },
+    {
+      "path": "GITHUB_PUBLICATION_GUIDE.md",
+      "bytes": 3932,
+      "sha256": "637276dbb23d1af11878083a7abe172fc455463905a0ba757cecdab7a801dbc0"
+    },
+    {
+      "path": "INSTALLATION.md",
+      "bytes": 4106,
+      "sha256": "7680d68e8cc87f9e9e4c2a27c526a93f3f2e98136848421de82bca496ddf05e7"
+    },
+    {
+      "path": "Install-TruthGuardian.ps1",
+      "bytes": 319,
+      "sha256": "1a7f6f328d1ada9d618ce56cc50790a73b43100db009f96b40db6613d8603018"
+    },
+    {
+      "path": "LICENSE_DECISION_REPORT.md",
+      "bytes": 1566,
+      "sha256": "90cf046e3d6c0733ff7b6af3b097e24b286c746ef418aed0174ff13a88f096c1"
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "bytes": 1363,
+      "sha256": "fcd723504f6a83cecd045554d99fa299710d9cd3b3d8c62c264e92a099a335e0"
+    },
+    {
+      "path": "PROPOSED_TAG_MESSAGE.txt",
+      "bytes": 446,
+      "sha256": "2a3a1c9603ded952f0cecd54246510cc0ff6c9ce77f417676ea42e516771544b"
+    },
+    {
+      "path": "QUICK_START.md",
+      "bytes": 864,
+      "sha256": "1055526932dce58482cbdb3e68fa89f5febc5c0cdff7194327016b0c11d9388e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9537,
+      "sha256": "d5c3a4f63befc4777e7356718a4bf9a846da3612c910c199068dd32ab40d8860"
+    },
+    {
+      "path": "RELEASE_ACCEPTANCE.md",
+      "bytes": 1481,
+      "sha256": "077edbff2c6dae7647e06fc82b7d024bf6e140522268d2a24a70aa9658b56eb4"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1248,
+      "sha256": "cc5d6bd497967a0c3b014d01bde9d42e816a76a0df16fd1d3b0577104682a66a"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 3720,
+      "sha256": "78009bfeb7eec4122e76fbb8d8af09eb5173b65fdbda01f4a5ea994a8d31f2ba"
+    },
+    {
+      "path": "RESOURCE_LICENSE_MATRIX.csv",
+      "bytes": 72866,
+      "sha256": "45463d27addaae86cab72c9196c5c4acf6e0957b2b0f2933ea80a38b3f8b9fee"
+    },
+    {
+      "path": "RUNTIME_ARTIFACT_MANIFEST.json",
+      "bytes": 115324,
+      "sha256": "4bb54970ea32afa7d38ca86ce72f100d5e98bfd024b05c2d4a9ad4d7e2ed1fe6"
+    },
+    {
+      "path": "RUNTIME_ASSET_ACQUISITION.md",
+      "bytes": 3139,
+      "sha256": "a352138a2f7748b7a512b31dc11b77f17ff4be5197de70a16d301f9137999705"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1065,
+      "sha256": "2b0ab8ebda063370fa1049ba609f25f9d5908bd5e2af9983a97d48a29f2aba6d"
+    },
+    {
+      "path": "Start-TruthGuardian.ps1",
+      "bytes": 630,
+      "sha256": "0104b984274da0461cd15e14ad2ef09162cdde193aa5e3679cdaf0584fe71be2"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3155,
+      "sha256": "dcc3b286900b6b1c631d7880b42e720858c30c0049477105ba0c6e700a976c0c"
+    },
+    {
+      "path": "TROUBLESHOOTING.md",
+      "bytes": 2804,
+      "sha256": "12441944ca4f83b0efb99cb98d8c7b06955dae644f10f107ec3bcd3addb48172"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/.env.example",
+      "bytes": 65,
+      "sha256": "fd17ad6853fdc625e865f4eb4306946df9b5bd2112b316e855d42a5a81dd15c2"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/.gitignore",
+      "bytes": 47,
+      "sha256": "ae617ff6001c5da6c1b727ebfb5c7c520ba975ea193c8288d90f53fde0a2ac9d"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/AGENTS.md",
+      "bytes": 679,
+      "sha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/README.md",
+      "bytes": 875,
+      "sha256": "5a3819099ef5494a23d702bde2524ee8f3c6f26cc3366f1eed782ad39e696083"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/about/page.js",
+      "bytes": 1491,
+      "sha256": "622afaafbff98bad308bdf136c2f53a9b3d1da12f98392b3af4e5ffdc60b193d"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/analysis-state.js",
+      "bytes": 428,
+      "sha256": "09df29a2613028b14208b2455c6acd39f36f2e49f03658f342e533fd10ce7ada"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/api/guardian/[operation]/route.js",
+      "bytes": 325,
+      "sha256": "6cd141629c070200e4fc35e0900a90195a47fbd71ed73ecd6d5aa5b95e0d53cf"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/examples/page.js",
+      "bytes": 1075,
+      "sha256": "24b4ff22ea33c71d17fa6a0b781c4fe5155dd2c6bb52cfb899d1fa5cd20f8e26"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/header.js",
+      "bytes": 723,
+      "sha256": "e29471ad393497f6d3cbcc85c7180389ece51b9d37f5590742f34876e1316163"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/icons.js",
+      "bytes": 1414,
+      "sha256": "021c9b709d72ece1f42ce1560584b36a08ea296df6db2b653a14f10cc3ccbd3e"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/layout.js",
+      "bytes": 1633,
+      "sha256": "dcd76841598ef843db36a345ce502b0ef63ff4969886a6133235705cd2d6cf29"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/page.js",
+      "bytes": 346,
+      "sha256": "ae6eace78a709661f236ff9dc996cfe876e8d20c6f3b630fbd73f18770468d6e"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/result/live.js",
+      "bytes": 575,
+      "sha256": "fffd9a7142f2f45656b70bdaf9788d90955c86cae6dbc8040dca345276f2401a"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/result/page.js",
+      "bytes": 826,
+      "sha256": "80ab6784786e0d2f480990426fa5d47d7a54a20864fdc2ffdfd7a1eb6e09daee"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/result/review.js",
+      "bytes": 12054,
+      "sha256": "ac37ef1fdb359dbf85501f0d20dbf1773d925b074020ad440543bd18732170cd"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/style.css",
+      "bytes": 17495,
+      "sha256": "4f0c8a48b2d433c81ed1d610c62e6660dafeb7835247fbae8c67801baa9734cb"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/app/workspace.js",
+      "bytes": 10941,
+      "sha256": "c26ff11f942cc74902a0ffa9ec7aa059b9e8321d75733d7abe68be9bdf9383c4"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/data/claims.mjs",
+      "bytes": 1466,
+      "sha256": "33bd490d9ff2dd040ea8b92338c9db371d2c7d20875748b21ce655da3760aad3"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/data/demo.mjs",
+      "bytes": 3623,
+      "sha256": "68bf748230cd3ab95ca643757ebd5834ed20348c617d143576b13529b409c033"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/data/examples.js",
+      "bytes": 2209,
+      "sha256": "f531a39952bc0139076c4f31a95f2bedabcd41b8297815a078126f8b5e31b4b0"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/data/verdict.mjs",
+      "bytes": 770,
+      "sha256": "7272e27528b01f1baf291216f6d3b32e42ed984a8f5bf7dcc006d4fe27a3b21a"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/lib/adapter.mjs",
+      "bytes": 3063,
+      "sha256": "0513f5f315f8abf0b5146f308bd2740923b0f7f221194a36e40bff59d056425a"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/lib/api.mjs",
+      "bytes": 3282,
+      "sha256": "d6c996ad54b589d705532a7b085891b4d197a56a06dba08949893e6493b1c0af"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/lib/proxy.mjs",
+      "bytes": 4677,
+      "sha256": "2a698523173f050341b187adca69a83afbd2f6f7b13344b1008a7e0cb561489e"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/package-lock.json",
+      "bytes": 31924,
+      "sha256": "936590da8651576922c70c272bd5cfa39c1e7dbcf44da5e866664d7ecc44cf62"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/package.json",
+      "bytes": 437,
+      "sha256": "d252b2e09291da9f1f9816a94deff98c82f0d9a4bd73376e06a465d46f018f77"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/LICENSE",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/app-icon.png",
+      "bytes": 57710,
+      "sha256": "5135a8951687f3e55c4db6895a682e8f08be2bc1f6a8fc597788ca5d41b9adbd"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
+      "bytes": 1085,
+      "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png",
+      "bytes": 140085,
+      "sha256": "d4f6d24ceb2a952e370702e3015a1ee2653cd73a7d0c267d884ec7dd474e6840"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/primary-horizontal.png",
+      "bytes": 72631,
+      "sha256": "f0058caaeeb1858a8f89e046cc92d04b86e82b27165fc95e0c3e69e81a61df5e"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/favicon.ico",
+      "bytes": 27841,
+      "sha256": "1736e1bef3ac7ce0170b77c9d73dd927a6f80508ceebd8abbfa54c8d54630eba"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/inter-latin-wght-normal.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/tests-external/claims.external.test.mjs",
+      "bytes": 1405,
+      "sha256": "9bd0f8eb362fbbaf9abc5056c3fd7220ab2e92c2b85425855a2c2b8f2ede69f9"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/tests/claims.test.mjs",
+      "bytes": 649,
+      "sha256": "d5648ded7966626639344cc54367c0b556f1dbc6c9017a5cdd73fb406be2e0a7"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/tests/integration.test.mjs",
+      "bytes": 9760,
+      "sha256": "0dc22898e89cc7a9b973b2838e597c75864a9132105ad5882f1505493f516fc1"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/tests/workflow.test.mjs",
+      "bytes": 2448,
+      "sha256": "a381b437254a644240f186b92ac05891ca3bad2aed80a6895b092a81deda0e27"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 2254,
+      "sha256": "079a269d3ed997c6b4a8c14531973fd938e4fd67b6515142c8defc0d02848944"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 1283,
+      "sha256": "80bec790acd15a0d409960fdf4974318696d4f5b035b209be69b7f539f2d0180"
+    },
+    {
+      "path": "VERSION.json",
+      "bytes": 192,
+      "sha256": "53426bcb929e9ea72e7afbcdc557869bff60192252bfa9da7161f60588a21751"
+    },
+    {
       "path": "assets/branding/BRAND_IDENTITY_GUIDELINES.md",
       "bytes": 4051,
       "sha256": "9f284afaf263f91829fab78a1840f09bc4e65dbbc5e9f5442af96d3f2c6018ae"
@@ -71,54 +386,9 @@
       "sha256": "4e9f0a4cb6d80cb3934894d53588b187b2ba8340dcaf2cd0a11472e42eea678e"
     },
     {
-      "path": "CHANGELOG.md",
-      "bytes": 800,
-      "sha256": "da1398bacd3c55d88268209513afa7ff5066ece873b340b21741342571b1bd9a"
-    },
-    {
-      "path": "CITATION.cff",
-      "bytes": 957,
-      "sha256": "5ca1510f6202d35ddaf393b8f3e5e1544a77a46a11c1f53578ea13c3a5c178f7"
-    },
-    {
-      "path": "COMPETITION_SUBMISSION_CHECKLIST.md",
-      "bytes": 2359,
-      "sha256": "9005e64e2ab77099ac48342e38fc6a709c4d88757fb59275d8d24196c9c3b1b9"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "bytes": 561,
-      "sha256": "d0fd03683cc7a55b9f448f3000e650283c0dca1d5c7a49b674c383eea028e633"
-    },
-    {
-      "path": "DATASET_AND_RESOURCE_GUIDE.md",
-      "bytes": 1193,
-      "sha256": "0535ca757cdafd08546b72d1b6c561433be593415de835ab7971b9c1d37c1e61"
-    },
-    {
       "path": "demonstration_fixtures.json",
       "bytes": 16489,
       "sha256": "f0032ea23db54509bdd6404c1f4886b3eb2834ccab2900f09bed18701594ef27"
-    },
-    {
-      "path": "GITHUB_PUBLICATION_GUIDE.md",
-      "bytes": 3932,
-      "sha256": "637276dbb23d1af11878083a7abe172fc455463905a0ba757cecdab7a801dbc0"
-    },
-    {
-      "path": "Install-TruthGuardian.ps1",
-      "bytes": 319,
-      "sha256": "1a7f6f328d1ada9d618ce56cc50790a73b43100db009f96b40db6613d8603018"
-    },
-    {
-      "path": "INSTALLATION.md",
-      "bytes": 4106,
-      "sha256": "7680d68e8cc87f9e9e4c2a27c526a93f3f2e98136848421de82bca496ddf05e7"
-    },
-    {
-      "path": "LICENSE_DECISION_REPORT.md",
-      "bytes": 1566,
-      "sha256": "90cf046e3d6c0733ff7b6af3b097e24b286c746ef418aed0174ff13a88f096c1"
     },
     {
       "path": "licenses/Inter-OFL.txt",
@@ -129,6 +399,16 @@
       "path": "licenses/Next-MIT.txt",
       "bytes": 1079,
       "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+    },
+    {
+      "path": "licenses/React-DOM-MIT.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/React-MIT.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
     },
     {
       "path": "licenses/python/annotated-doc/LICENSE",
@@ -221,14 +501,14 @@
       "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
     },
     {
-      "path": "licenses/python/jsonschema/COPYING",
-      "bytes": 1057,
-      "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
-    },
-    {
       "path": "licenses/python/jsonschema-specifications/COPYING",
       "bytes": 1057,
       "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+    },
+    {
+      "path": "licenses/python/jsonschema/COPYING",
+      "bytes": 1057,
+      "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
     },
     {
       "path": "licenses/python/markupsafe/LICENSE.txt",
@@ -251,11 +531,6 @@
       "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
     },
     {
-      "path": "licenses/python/numpy/dragon4_LICENSE.txt",
-      "bytes": 1441,
-      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
-    },
-    {
       "path": "licenses/python/numpy/LICENSE",
       "bytes": 1616,
       "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
@@ -269,6 +544,11 @@
       "path": "licenses/python/numpy/LICENSE.txt",
       "bytes": 2314,
       "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+    },
+    {
+      "path": "licenses/python/numpy/dragon4_LICENSE.txt",
+      "bytes": 1441,
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
     },
     {
       "path": "licenses/python/packaging/LICENSE",
@@ -311,14 +591,14 @@
       "sha256": "7e0ade1097757e73899270990230098ca2668701bb7b62831956b5cbbc612033"
     },
     {
-      "path": "licenses/python/pydantic/LICENSE",
-      "bytes": 1129,
-      "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
-    },
-    {
       "path": "licenses/python/pydantic-core/LICENSE",
       "bytes": 1101,
       "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+    },
+    {
+      "path": "licenses/python/pydantic/LICENSE",
+      "bytes": 1129,
+      "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
     },
     {
       "path": "licenses/python/python-dateutil/LICENSE",
@@ -466,16 +746,6 @@
       "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
     },
     {
-      "path": "licenses/React-DOM-MIT.txt",
-      "bytes": 1088,
-      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
-    },
-    {
-      "path": "licenses/React-MIT.txt",
-      "bytes": 1088,
-      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
-    },
-    {
       "path": "locks/requirements-common.lock",
       "bytes": 1048,
       "sha256": "91e8d798374761b4ff2deb4279f6bb86c329e1cd07ffa76a4707e6955aaf186c"
@@ -494,36 +764,6 @@
       "path": "manifests/SCIENTIFIC_PUBLICATION_DERIVATIVES.json",
       "bytes": 1741,
       "sha256": "0e6281fd551d41b2246f012c5eb279ac4862ea43e56281003b1be5c0a96c53a2"
-    },
-    {
-      "path": "MODEL_CARD.md",
-      "bytes": 1363,
-      "sha256": "fcd723504f6a83cecd045554d99fa299710d9cd3b3d8c62c264e92a099a335e0"
-    },
-    {
-      "path": "PROPOSED_TAG_MESSAGE.txt",
-      "bytes": 446,
-      "sha256": "2a3a1c9603ded952f0cecd54246510cc0ff6c9ce77f417676ea42e516771544b"
-    },
-    {
-      "path": "QUICK_START.md",
-      "bytes": 864,
-      "sha256": "1055526932dce58482cbdb3e68fa89f5febc5c0cdff7194327016b0c11d9388e"
-    },
-    {
-      "path": "README.md",
-      "bytes": 9537,
-      "sha256": "d5c3a4f63befc4777e7356718a4bf9a846da3612c910c199068dd32ab40d8860"
-    },
-    {
-      "path": "RELEASE_ACCEPTANCE.md",
-      "bytes": 1481,
-      "sha256": "077edbff2c6dae7647e06fc82b7d024bf6e140522268d2a24a70aa9658b56eb4"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "bytes": 1248,
-      "sha256": "cc5d6bd497967a0c3b014d01bde9d42e816a76a0df16fd1d3b0577104682a66a"
     },
     {
       "path": "release_tools/assets.py",
@@ -556,29 +796,9 @@
       "sha256": "60e7259dc6c3b9f016326bde1783f4b6401effdd1039ce110225a2a7220299dd"
     },
     {
-      "path": "REPRODUCIBILITY.md",
-      "bytes": 2693,
-      "sha256": "d33b73b5ace2524f807531c197f67f2f76c808eb428904b58ca5bd414bd9de40"
-    },
-    {
       "path": "requirements-ci.txt",
       "bytes": 122,
       "sha256": "f70393ca4e6a304afad2cde18e985df931c8aa3605ce043d2a4a5c2b458caf9e"
-    },
-    {
-      "path": "RESOURCE_LICENSE_MATRIX.csv",
-      "bytes": 72866,
-      "sha256": "45463d27addaae86cab72c9196c5c4acf6e0957b2b0f2933ea80a38b3f8b9fee"
-    },
-    {
-      "path": "RUNTIME_ARTIFACT_MANIFEST.json",
-      "bytes": 115324,
-      "sha256": "4bb54970ea32afa7d38ca86ce72f100d5e98bfd024b05c2d4a9ad4d7e2ed1fe6"
-    },
-    {
-      "path": "RUNTIME_ASSET_ACQUISITION.md",
-      "bytes": 3139,
-      "sha256": "a352138a2f7748b7a512b31dc11b77f17ff4be5197de70a16d301f9137999705"
     },
     {
       "path": "scripts/run_lightweight_backend_tests.py",
@@ -591,224 +811,9 @@
       "sha256": "d697dfd0c6f49d5ae478357ee6a4f6d3fac14839313b368a16d800411212641e"
     },
     {
-      "path": "SECURITY.md",
-      "bytes": 1065,
-      "sha256": "2b0ab8ebda063370fa1049ba609f25f9d5908bd5e2af9983a97d48a29f2aba6d"
-    },
-    {
-      "path": "Start-TruthGuardian.ps1",
-      "bytes": 630,
-      "sha256": "0104b984274da0461cd15e14ad2ef09162cdde193aa5e3679cdaf0584fe71be2"
-    },
-    {
       "path": "tests/test_distribution.py",
       "bytes": 3655,
       "sha256": "b1030ad1293e5db1b5563d499e08d404931ab4132c70856a4180b1ace3eb849b"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 3155,
-      "sha256": "dcc3b286900b6b1c631d7880b42e720858c30c0049477105ba0c6e700a976c0c"
-    },
-    {
-      "path": "TROUBLESHOOTING.md",
-      "bytes": 2804,
-      "sha256": "12441944ca4f83b0efb99cb98d8c7b06955dae644f10f107ec3bcd3addb48172"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/.env.example",
-      "bytes": 65,
-      "sha256": "fd17ad6853fdc625e865f4eb4306946df9b5bd2112b316e855d42a5a81dd15c2"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/.gitignore",
-      "bytes": 47,
-      "sha256": "ae617ff6001c5da6c1b727ebfb5c7c520ba975ea193c8288d90f53fde0a2ac9d"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/AGENTS.md",
-      "bytes": 679,
-      "sha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/about/page.js",
-      "bytes": 1491,
-      "sha256": "622afaafbff98bad308bdf136c2f53a9b3d1da12f98392b3af4e5ffdc60b193d"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/analysis-state.js",
-      "bytes": 428,
-      "sha256": "09df29a2613028b14208b2455c6acd39f36f2e49f03658f342e533fd10ce7ada"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/api/guardian/[operation]/route.js",
-      "bytes": 325,
-      "sha256": "6cd141629c070200e4fc35e0900a90195a47fbd71ed73ecd6d5aa5b95e0d53cf"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/examples/page.js",
-      "bytes": 1075,
-      "sha256": "24b4ff22ea33c71d17fa6a0b781c4fe5155dd2c6bb52cfb899d1fa5cd20f8e26"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/header.js",
-      "bytes": 723,
-      "sha256": "e29471ad393497f6d3cbcc85c7180389ece51b9d37f5590742f34876e1316163"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/icons.js",
-      "bytes": 1414,
-      "sha256": "021c9b709d72ece1f42ce1560584b36a08ea296df6db2b653a14f10cc3ccbd3e"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/layout.js",
-      "bytes": 1633,
-      "sha256": "dcd76841598ef843db36a345ce502b0ef63ff4969886a6133235705cd2d6cf29"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/page.js",
-      "bytes": 346,
-      "sha256": "ae6eace78a709661f236ff9dc996cfe876e8d20c6f3b630fbd73f18770468d6e"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/result/live.js",
-      "bytes": 575,
-      "sha256": "fffd9a7142f2f45656b70bdaf9788d90955c86cae6dbc8040dca345276f2401a"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/result/page.js",
-      "bytes": 826,
-      "sha256": "80ab6784786e0d2f480990426fa5d47d7a54a20864fdc2ffdfd7a1eb6e09daee"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/result/review.js",
-      "bytes": 12054,
-      "sha256": "ac37ef1fdb359dbf85501f0d20dbf1773d925b074020ad440543bd18732170cd"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/style.css",
-      "bytes": 17495,
-      "sha256": "4f0c8a48b2d433c81ed1d610c62e6660dafeb7835247fbae8c67801baa9734cb"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/app/workspace.js",
-      "bytes": 10941,
-      "sha256": "c26ff11f942cc74902a0ffa9ec7aa059b9e8321d75733d7abe68be9bdf9383c4"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/data/claims.mjs",
-      "bytes": 1466,
-      "sha256": "33bd490d9ff2dd040ea8b92338c9db371d2c7d20875748b21ce655da3760aad3"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/data/demo.mjs",
-      "bytes": 3623,
-      "sha256": "68bf748230cd3ab95ca643757ebd5834ed20348c617d143576b13529b409c033"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/data/examples.js",
-      "bytes": 2209,
-      "sha256": "f531a39952bc0139076c4f31a95f2bedabcd41b8297815a078126f8b5e31b4b0"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/data/verdict.mjs",
-      "bytes": 770,
-      "sha256": "7272e27528b01f1baf291216f6d3b32e42ed984a8f5bf7dcc006d4fe27a3b21a"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/lib/adapter.mjs",
-      "bytes": 3063,
-      "sha256": "0513f5f315f8abf0b5146f308bd2740923b0f7f221194a36e40bff59d056425a"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/lib/api.mjs",
-      "bytes": 3282,
-      "sha256": "d6c996ad54b589d705532a7b085891b4d197a56a06dba08949893e6493b1c0af"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/lib/proxy.mjs",
-      "bytes": 4677,
-      "sha256": "2a698523173f050341b187adca69a83afbd2f6f7b13344b1008a7e0cb561489e"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/package-lock.json",
-      "bytes": 31924,
-      "sha256": "936590da8651576922c70c272bd5cfa39c1e7dbcf44da5e866664d7ecc44cf62"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/package.json",
-      "bytes": 375,
-      "sha256": "58fc24e23255ac357885cc6b73e00895e49f0789a99f408095ec94bfcff64c1f"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/branding/app-icon.png",
-      "bytes": 57710,
-      "sha256": "5135a8951687f3e55c4db6895a682e8f08be2bc1f6a8fc597788ca5d41b9adbd"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
-      "bytes": 1085,
-      "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png",
-      "bytes": 140085,
-      "sha256": "d4f6d24ceb2a952e370702e3015a1ee2653cd73a7d0c267d884ec7dd474e6840"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/branding/primary-horizontal.png",
-      "bytes": 72631,
-      "sha256": "f0058caaeeb1858a8f89e046cc92d04b86e82b27165fc95e0c3e69e81a61df5e"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/favicon.ico",
-      "bytes": 27841,
-      "sha256": "1736e1bef3ac7ce0170b77c9d73dd927a6f80508ceebd8abbfa54c8d54630eba"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/inter-latin-wght-normal.woff2",
-      "bytes": 48256,
-      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/public/LICENSE",
-      "bytes": 4477,
-      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/README.md",
-      "bytes": 875,
-      "sha256": "5a3819099ef5494a23d702bde2524ee8f3c6f26cc3366f1eed782ad39e696083"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/tests/claims.test.mjs",
-      "bytes": 1928,
-      "sha256": "7bc13b60041625c28c8a655bb3169c17d304f5a17cbf85cbd09df32c582c466b"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/tests/integration.test.mjs",
-      "bytes": 9760,
-      "sha256": "0dc22898e89cc7a9b973b2838e597c75864a9132105ad5882f1505493f516fc1"
-    },
-    {
-      "path": "Truth-Guardian-Frontend/tests/workflow.test.mjs",
-      "bytes": 2448,
-      "sha256": "a381b437254a644240f186b92ac05891ca3bad2aed80a6895b092a81deda0e27"
-    },
-    {
-      "path": "USER_GUIDE.md",
-      "bytes": 2254,
-      "sha256": "079a269d3ed997c6b4a8c14531973fd938e4fd67b6515142c8defc0d02848944"
-    },
-    {
-      "path": "VERIFICATION.md",
-      "bytes": 1283,
-      "sha256": "80bec790acd15a0d409960fdf4974318696d4f5b035b209be69b7f539f2d0180"
-    },
-    {
-      "path": "VERSION.json",
-      "bytes": 192,
-      "sha256": "53426bcb929e9ea72e7afbcdc557869bff60192252bfa9da7161f60588a21751"
     },
     {
       "path": "wp3_1/src/truth_guardian_wp3/__init__.py",
@@ -1194,6 +1199,11 @@
       "path": "wp4_4_5/tests/test_hardening.py",
       "bytes": 1551,
       "sha256": "2cd71ea95415ed915845f1efdbcf1bc2b63b067a155db5e72c4058619ffc03de"
+    },
+    {
+      "path": "wp5_1_2/README.md",
+      "bytes": 856,
+      "sha256": "257c54762753062be1cf2ac50e39834fc462f29d78741d3e6fae4def31536bdc"
     },
     {
       "path": "wp5_1_2/branding/guidelines/BRAND_IDENTITY_GUIDELINES.md",
@@ -2166,16 +2176,6 @@
       "sha256": "273e62260f26a64db482b5d9d0519075452ed40285c08767abdb925ba2f26651"
     },
     {
-      "path": "wp5_1_2/README.md",
-      "bytes": 856,
-      "sha256": "257c54762753062be1cf2ac50e39834fc462f29d78741d3e6fae4def31536bdc"
-    },
-    {
-      "path": "wp5_1_2/report/references.bib",
-      "bytes": 12430,
-      "sha256": "f26318932ef73a61447b03db74840140e7da7e3de8223e93aa19125edd1cc7fe"
-    },
-    {
       "path": "wp5_1_2/report/Truth_Guardian_Scientific_Report.docx",
       "bytes": 4411392,
       "sha256": "be58e02cbe7dc7ea70692c68abbc8f1534b860bbc5e1cd70ebcf2cc638166436"
@@ -2194,6 +2194,11 @@
       "path": "wp5_1_2/report/Truth_Guardian_Scientific_Report.tex",
       "bytes": 109346,
       "sha256": "2d258a4bad6d0e4e758e3f13179ab47b78d6ceafdbb0b9dd23a94723a17fbc58"
+    },
+    {
+      "path": "wp5_1_2/report/references.bib",
+      "bytes": 12430,
+      "sha256": "f26318932ef73a61447b03db74840140e7da7e3de8223e93aa19125edd1cc7fe"
     },
     {
       "path": "wp5_1_2/source/chart-data/bootstrap_replay_deltas.csv",
@@ -2231,14 +2236,14 @@
       "sha256": "6d380ce73e44a29bd01cb3caeb41853125160bfcc5746fe0fed0797e73b3e2fe"
     },
     {
-      "path": "wp5_1_2/source/report-build/build_documents.py",
-      "bytes": 28808,
-      "sha256": "43271a6440a99f9c047c7e53ae522a72013de6dace88b68f82c61631ea46828c"
-    },
-    {
       "path": "wp5_1_2/source/report-build/BUILD_REQUIREMENTS.txt",
       "bytes": 605,
       "sha256": "7288a1472e210edaab5a8daf36eee77d41318f5e422deac8f583e81bd597a611"
+    },
+    {
+      "path": "wp5_1_2/source/report-build/build_documents.py",
+      "bytes": 28808,
+      "sha256": "43271a6440a99f9c047c7e53ae522a72013de6dace88b68f82c61631ea46828c"
     },
     {
       "path": "wp5_1_2/source/report-build/finalize_docx.py",
@@ -2319,101 +2324,6 @@
       "path": "wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.tex",
       "bytes": 43863,
       "sha256": "d912e1aae1e144f762f0632dc0dba2593700faf641e05963b1c3e0869b51293a"
-    },
-    {
-      "path": "wp5_1_2/tables/datasets/frozen_splits.csv",
-      "bytes": 123,
-      "sha256": "ae9cf10574f7d448d27c970d6c833d0c8ae076767e4d22d1391f5c402db54239"
-    },
-    {
-      "path": "wp5_1_2/tables/datasets/preprocessing_units.csv",
-      "bytes": 224,
-      "sha256": "13a5f080403f814068fb232c443d7b2d781b799d2b821b847fc758fbbbb820e8"
-    },
-    {
-      "path": "wp5_1_2/tables/datasets/research_roles.csv",
-      "bytes": 277,
-      "sha256": "4736189da35893c6fb251cafc5bdd60ccb1f7c16b48ccb7140039afc7c489af9"
-    },
-    {
-      "path": "wp5_1_2/tables/datasets/span_and_length_statistics.csv",
-      "bytes": 299,
-      "sha256": "1e9e62c1b342c2b9404078722cfdc8347932cf6bc37aca31560ef608f0cdc575"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/all_historical_comparisons.csv",
-      "bytes": 32311,
-      "sha256": "e87c8fe6371e7f273e16bcbfa7772a736eace8f19dcf4ffb7c1ce8c30b9b2e04"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/error_by_generator.csv",
-      "bytes": 215,
-      "sha256": "13103329f5ca0b08fd0de901507e3cb74f763cf038bcf0337cbdfa06c68b2a2a"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/error_by_task_type.csv",
-      "bytes": 103,
-      "sha256": "8892446a2ed2f3d3d7200b527df39fae22a78638d6da9532ee37b51cfd26a76b"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/final_metrics.csv",
-      "bytes": 300,
-      "sha256": "290982f4edd3439617ec7a83e00201607a10c25576ecbf4a9260edae1d2ccefe"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/input_ablations.csv",
-      "bytes": 3329,
-      "sha256": "9332b7e55568ab0a70ef3517345ed2608d5db1cc8ce7f28f2f14be860ab23a0a"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/recorded_fusion_alternatives.csv",
-      "bytes": 2409,
-      "sha256": "da3ba655dbaa165aec424b90ccf6b86458f0bd1f734a9e1f5885ca9a7970f32e"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/retrieval_ablation.csv",
-      "bytes": 791,
-      "sha256": "de9fa21dc953764913c80f2c6a1ccfec39608617a892e78516d3b6ac7cf7515a"
-    },
-    {
-      "path": "wp5_1_2/tables/experiments/threshold_proximity_error_ids.csv",
-      "bytes": 1114,
-      "sha256": "4f14232f9cdfa7c4233649fd081617d40270c564b5f73bb6c0cb0e9f054edb82"
-    },
-    {
-      "path": "wp5_1_2/tables/models/active_neural_parameters.csv",
-      "bytes": 1051,
-      "sha256": "cdd81759fc96d34cf8a1272947032e69d59d152d1f0572065d8ba7d8cd91d6cb"
-    },
-    {
-      "path": "wp5_1_2/tables/models/all_recorded_training_runs.csv",
-      "bytes": 1726,
-      "sha256": "37fb5067250179b5cfd70ee44309007f279d68fee643130ba104386a64e0083b"
-    },
-    {
-      "path": "wp5_1_2/tables/models/common_test_model_comparison.csv",
-      "bytes": 8801,
-      "sha256": "81a129451333327ec52617119c3cd5e93461b8f8335f88bc09766b6acdec1db7"
-    },
-    {
-      "path": "wp5_1_2/tables/models/complete_hybrid_feature_dictionary.csv",
-      "bytes": 20518,
-      "sha256": "16624f2099bd79f1657bfe593351057ad436d5df83ab24f6ee72f72d7cdb21ee"
-    },
-    {
-      "path": "wp5_1_2/tables/models/final_training_configurations.csv",
-      "bytes": 969,
-      "sha256": "bfea02414b019fbd56eea68404c8a95c7d918b50e829352f7d40adbf16467123"
-    },
-    {
-      "path": "wp5_1_2/tables/performance/wp4_4_5_matched_device_benchmark.csv",
-      "bytes": 854,
-      "sha256": "652fd1db1d6ec439130d5e2b7f4fabffdeaf362a5e62665d36c9baa1364eebc4"
-    },
-    {
-      "path": "wp5_1_2/tables/statistics/original_cluster_intervals.csv",
-      "bytes": 954,
-      "sha256": "4b472c64bc2cb67ab54137e5bb164015c15d09eb1b5e1ceb3f8bef9509d7ce33"
     },
     {
       "path": "wp5_1_2/tables/T01.csv",
@@ -2541,6 +2451,101 @@
       "sha256": "bf9e9368f5a3e5e8a61ddd98c18479b8e95c00c256ef414267f3af8531e5c48b"
     },
     {
+      "path": "wp5_1_2/tables/datasets/frozen_splits.csv",
+      "bytes": 123,
+      "sha256": "ae9cf10574f7d448d27c970d6c833d0c8ae076767e4d22d1391f5c402db54239"
+    },
+    {
+      "path": "wp5_1_2/tables/datasets/preprocessing_units.csv",
+      "bytes": 224,
+      "sha256": "13a5f080403f814068fb232c443d7b2d781b799d2b821b847fc758fbbbb820e8"
+    },
+    {
+      "path": "wp5_1_2/tables/datasets/research_roles.csv",
+      "bytes": 277,
+      "sha256": "4736189da35893c6fb251cafc5bdd60ccb1f7c16b48ccb7140039afc7c489af9"
+    },
+    {
+      "path": "wp5_1_2/tables/datasets/span_and_length_statistics.csv",
+      "bytes": 299,
+      "sha256": "1e9e62c1b342c2b9404078722cfdc8347932cf6bc37aca31560ef608f0cdc575"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/all_historical_comparisons.csv",
+      "bytes": 32311,
+      "sha256": "e87c8fe6371e7f273e16bcbfa7772a736eace8f19dcf4ffb7c1ce8c30b9b2e04"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/error_by_generator.csv",
+      "bytes": 215,
+      "sha256": "13103329f5ca0b08fd0de901507e3cb74f763cf038bcf0337cbdfa06c68b2a2a"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/error_by_task_type.csv",
+      "bytes": 103,
+      "sha256": "8892446a2ed2f3d3d7200b527df39fae22a78638d6da9532ee37b51cfd26a76b"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/final_metrics.csv",
+      "bytes": 300,
+      "sha256": "290982f4edd3439617ec7a83e00201607a10c25576ecbf4a9260edae1d2ccefe"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/input_ablations.csv",
+      "bytes": 3329,
+      "sha256": "9332b7e55568ab0a70ef3517345ed2608d5db1cc8ce7f28f2f14be860ab23a0a"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/recorded_fusion_alternatives.csv",
+      "bytes": 2409,
+      "sha256": "da3ba655dbaa165aec424b90ccf6b86458f0bd1f734a9e1f5885ca9a7970f32e"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/retrieval_ablation.csv",
+      "bytes": 791,
+      "sha256": "de9fa21dc953764913c80f2c6a1ccfec39608617a892e78516d3b6ac7cf7515a"
+    },
+    {
+      "path": "wp5_1_2/tables/experiments/threshold_proximity_error_ids.csv",
+      "bytes": 1114,
+      "sha256": "4f14232f9cdfa7c4233649fd081617d40270c564b5f73bb6c0cb0e9f054edb82"
+    },
+    {
+      "path": "wp5_1_2/tables/models/active_neural_parameters.csv",
+      "bytes": 1051,
+      "sha256": "cdd81759fc96d34cf8a1272947032e69d59d152d1f0572065d8ba7d8cd91d6cb"
+    },
+    {
+      "path": "wp5_1_2/tables/models/all_recorded_training_runs.csv",
+      "bytes": 1726,
+      "sha256": "37fb5067250179b5cfd70ee44309007f279d68fee643130ba104386a64e0083b"
+    },
+    {
+      "path": "wp5_1_2/tables/models/common_test_model_comparison.csv",
+      "bytes": 8801,
+      "sha256": "81a129451333327ec52617119c3cd5e93461b8f8335f88bc09766b6acdec1db7"
+    },
+    {
+      "path": "wp5_1_2/tables/models/complete_hybrid_feature_dictionary.csv",
+      "bytes": 20518,
+      "sha256": "16624f2099bd79f1657bfe593351057ad436d5df83ab24f6ee72f72d7cdb21ee"
+    },
+    {
+      "path": "wp5_1_2/tables/models/final_training_configurations.csv",
+      "bytes": 969,
+      "sha256": "bfea02414b019fbd56eea68404c8a95c7d918b50e829352f7d40adbf16467123"
+    },
+    {
+      "path": "wp5_1_2/tables/performance/wp4_4_5_matched_device_benchmark.csv",
+      "bytes": 854,
+      "sha256": "652fd1db1d6ec439130d5e2b7f4fabffdeaf362a5e62665d36c9baa1364eebc4"
+    },
+    {
+      "path": "wp5_1_2/tables/statistics/original_cluster_intervals.csv",
+      "bytes": 954,
+      "sha256": "4b472c64bc2cb67ab54137e5bb164015c15d09eb1b5e1ceb3f8bef9509d7ce33"
+    },
+    {
       "path": "wp5_1_2/verification/COMPLETE_METRIC_REPLAY.json",
       "bytes": 9039,
       "sha256": "85e803671272fbf5b4f59592db24e1ca7e33f79ebc82c6e98040bdf384e25ef8"
@@ -2571,14 +2576,14 @@
       "sha256": "408db382ee381608302c37fb4f60d9c15c884a79ea967e48891e740306fa595c"
     },
     {
-      "path": "wp5_1_2/visualization-catalog/index.html",
-      "bytes": 32391,
-      "sha256": "8f7f29b5166354bc0a7e15fec3363479ef6978abd0bfb310b08df18e053f70a2"
-    },
-    {
       "path": "wp5_1_2/visualization-catalog/Truth_Guardian_Visualization_Catalog.pdf",
       "bytes": 10143125,
       "sha256": "00d2066a7a2885eaa3eae607cf65513597d50334a2edfc04b40d6ae722bcdb6b"
+    },
+    {
+      "path": "wp5_1_2/visualization-catalog/index.html",
+      "bytes": 32391,
+      "sha256": "8f7f29b5166354bc0a7e15fec3363479ef6978abd0bfb310b08df18e053f70a2"
     }
   ],
   "self_excluded": true

@@ -19,3 +19,42 @@ npm.cmd --prefix Truth-Guardian-Frontend test
 Backend tests need the pinned requirements-service.txt closure. Full frontend build additionally requires the private exact Peacock JSON inputs; CI does not download them or fabricate replacements. Genuine integration requires all external model assets and sufficient RAM/VRAM. Prepared offline guards permit loopback only; Swagger CDN docs are outside offline certification. No hosted CI result is asserted.
 
 Lightweight CI installs requirements-ci.txt and explicitly reports three skipped torch-framework probes. The other 31 backend tests run without importing torch; the full prepared-runtime suite of 34 passed separately. Scientific hardening/evaluation tests use the pinned small NumPy/SciPy/scikit-learn closure. No model or torch download is required for basic CI.
+
+## Frontend test scopes
+
+The frontend test suite is separated into two scopes:
+
+- Source tests: 32 tests requiring no private external fixtures.
+- External fixture tests: 3 tests requiring the exact authorized
+  Peacock JSON resources.
+
+Run the lightweight source tests:
+
+```powershell
+npm.cmd --prefix Truth-Guardian-Frontend test
+```
+
+After importing the exact authorized external resources, run:
+
+```powershell
+npm.cmd --prefix Truth-Guardian-Frontend run test:external
+```
+
+GitHub Actions runs the source test suite without downloading
+private resources or fabricating replacement fixtures.
+
+Local lightweight CI verification:
+
+| Test suite | Passed | Failed | Skipped |
+|---|---:|---:|---:|
+| Frontend source | 32 | 0 | 0 |
+| Repository | 9 | 0 | 0 |
+| Lightweight backend | 31 | 0 | 3 |
+| Regression | 8 | 0 | 0 |
+| Total | 80 | 0 | 3 |
+
+The three backend skips are intentional optional PyTorch checks.
+External frontend tests are preserved separately and are not
+included in these totals.
+
+Hosted GitHub Actions acceptance remains pending.
