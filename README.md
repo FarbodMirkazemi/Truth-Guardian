@@ -2,6 +2,8 @@
 
 # Truth Guardian
 
+[![Lightweight CI](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/workflows/checks.yml)
+
 **Evidence-relative hallucination detection with specialized encoders, natural language inference and score fusion.** Prepared for iWISE 2026 AI Challenge 4. Version 1.0.1-competition is a branding and distribution release candidate; the scientific model is unchanged.
 
 AI answers can sound credible while contradicting or going beyond their supplied sources. Truth Guardian helps a reviewer inspect that gap: provide a question, answer and reference text to obtain an evidence-relative decision, an uncalibrated fusion score, suspect spans and provisional claim/evidence relationships. It does not generate corrected answers, retrieve the open web or certify factual truth.
@@ -81,7 +83,7 @@ No original Git database, model weights, raw corpora, training checkpoints, venv
 
 ## Scientific documentation and reproducibility
 
-Read the [45-page scientific report](wp5_1_2/report/Truth_Guardian_Scientific_Report.pdf), [21-page supplement](wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.pdf), [visualization gallery](wp5_1_2/visualization-catalog/index.html) and [85-claim evidence inventory](wp5_1_2/evidence/SCIENTIFIC_EVIDENCE_INVENTORY.csv). Editable Word, Markdown, LaTeX, BibTeX, DOT and SVG are included. Scientific documents describe the frozen v1.0.0 model; application branding is v1.0.1. [Reproducibility levels and commands](REPRODUCIBILITY.md) distinguish chart rebuilding, metric replay with private research inputs, inference and historical training. CI is prepared locally; no hosted GitHub Actions run is claimed.
+Read the [45-page scientific report](wp5_1_2/report/Truth_Guardian_Scientific_Report.pdf), [21-page supplement](wp5_1_2/supplementary/Truth_Guardian_Supplementary_Material.pdf), [visualization gallery](wp5_1_2/visualization-catalog/index.html) and [85-claim evidence inventory](wp5_1_2/evidence/SCIENTIFIC_EVIDENCE_INVENTORY.csv). Editable Word, Markdown, LaTeX, BibTeX, DOT and SVG are included. Scientific documents describe the frozen v1.0.0 model; application branding is v1.0.1. [Reproducibility levels and commands](REPRODUCIBILITY.md) distinguish chart rebuilding, metric replay with private research inputs, inference and historical training. Lightweight source CI passed on GitHub Actions ([verified run](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/runs/49859676214), commit `7222e79`).
 
 ## Team Members and Contributions
 

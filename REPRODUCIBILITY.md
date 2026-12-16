@@ -16,7 +16,7 @@ python -I -m unittest discover -s wp4_4_5/tests -v
 npm.cmd --prefix Truth-Guardian-Frontend test
 ```
 
-Backend tests need the pinned requirements-service.txt closure. Full frontend build additionally requires the private exact Peacock JSON inputs; CI does not download them or fabricate replacements. Genuine integration requires all external model assets and sufficient RAM/VRAM. Prepared offline guards permit loopback only; Swagger CDN docs are outside offline certification. No hosted CI result is asserted.
+Backend tests need the pinned requirements-service.txt closure. Full frontend build additionally requires the private exact Peacock JSON inputs; CI does not download them or fabricate replacements. Genuine integration requires all external model assets and sufficient RAM/VRAM. Prepared offline guards permit loopback only; Swagger CDN docs are outside offline certification. Lightweight hosted CI passed ([verified run](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/runs/49859676214)).
 
 Lightweight CI installs requirements-ci.txt and explicitly reports three skipped torch-framework probes. The other 31 backend tests run without importing torch; the full prepared-runtime suite of 34 passed separately. Scientific hardening/evaluation tests use the pinned small NumPy/SciPy/scikit-learn closure. No model or torch download is required for basic CI.
 
@@ -57,4 +57,4 @@ The three backend skips are intentional optional PyTorch checks.
 External frontend tests are preserved separately and are not
 included in these totals.
 
-Hosted GitHub Actions acceptance remains pending.
+Hosted lightweight CI acceptance: PASS ([run #2](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/runs/49859676214), commit `7222e79`).

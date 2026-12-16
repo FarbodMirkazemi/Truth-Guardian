@@ -87,8 +87,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9537,
-      "sha256": "d5c3a4f63befc4777e7356718a4bf9a846da3612c910c199068dd32ab40d8860"
+      "bytes": 9744,
+      "sha256": "601ed3d1a28d9768d7ec922caa36f7114ef39aca7abfad09792d37e6e4446896"
     },
     {
       "path": "RELEASE_ACCEPTANCE.md",
@@ -102,8 +102,8 @@
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 3720,
-      "sha256": "78009bfeb7eec4122e76fbb8d8af09eb5173b65fdbda01f4a5ea994a8d31f2ba"
+      "bytes": 3905,
+      "sha256": "e344223e62ff4fd42ebe84ddd4856b6889e3d23b5b96d310b463c56214c53f26"
     },
     {
       "path": "RESOURCE_LICENSE_MATRIX.csv",
@@ -332,8 +332,8 @@
     },
     {
       "path": "VERIFICATION.md",
-      "bytes": 1283,
-      "sha256": "80bec790acd15a0d409960fdf4974318696d4f5b035b209be69b7f539f2d0180"
+      "bytes": 1401,
+      "sha256": "b722922f893229ff1706e1cb0a35377b5562c97808b450039cacfb5db365db0d"
     },
     {
       "path": "VERSION.json",
