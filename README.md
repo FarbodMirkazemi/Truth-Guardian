@@ -1,10 +1,14 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png"><img src="Truth-Guardian-Frontend/public/branding/primary-horizontal.png" width="420" alt="Truth Guardian"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="Truth-Guardian-Frontend/public/branding/k12-wordmark-light.svg">
+  <img src="Truth-Guardian-Frontend/public/branding/k12-wordmark-light.png" width="360" alt="Truth Guardian">
+</picture>
 
 # Truth Guardian
 
 [![Lightweight CI](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/FarbodMirkazemi/Truth-Guardian/actions/workflows/checks.yml)
 
-**Evidence-relative hallucination detection with specialized encoders, natural language inference and score fusion.** Prepared for iWISE 2026 AI Challenge 4. Version 1.0.1-competition is a branding and distribution release candidate; the scientific model is unchanged.
+**Evidence-relative hallucination detection with specialized encoders, natural language inference and score fusion.** Prepared for iWISE 2026 AI Challenge 4. Version 1.0.2-competition is a visual branding patch; the scientific model is unchanged.
 
 AI answers can sound credible while contradicting or going beyond their supplied sources. Truth Guardian helps a reviewer inspect that gap: provide a question, answer and reference text to obtain an evidence-relative decision, an uncalibrated fusion score, suspect spans and provisional claim/evidence relationships. It does not generate corrected answers, retrieve the open web or certify factual truth.
 

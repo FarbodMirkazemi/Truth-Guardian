@@ -15,7 +15,7 @@ export const metadata = {
     title: "Truth Guardian",
     description: "Evidence-relative analysis of AI responses against supplied references.",
     type: "website",
-    images: [{ url: "/branding/primary-horizontal.png", width: 4096, height: 1024, alt: "Truth Guardian" }],
+    images: [{ url: "/branding/k12-wordmark-light.png", width: 4096, height: 1059, alt: "Truth Guardian" }],
   },
   twitter: { card: "summary", title: "Truth Guardian", description: "Evidence-relative AI response analysis.", images: ["/branding/app-icon.png"] },
 };

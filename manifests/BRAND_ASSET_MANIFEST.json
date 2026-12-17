@@ -1,7 +1,169 @@
 {
   "identity": "S1/K12; 45-degree magnifier",
   "package_sha256": "6708aa9682d6a4653c4996e1e059cebabcd9c39cdc9c170475005b3bbf3c5a24",
+  "proprietary_fonts_distributed": false,
+  "original_master_changed": false,
+  "version": "1.0.2-competition",
+  "status": "owner-approved visual patch",
   "files": [
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-symbol-dark.png",
+      "file": "k12-symbol-dark.png",
+      "format": ".png",
+      "bytes": 72225,
+      "sha256": "88238757deb28eee83d49d628e069517a9ad15e0d9fae82f750a2c37ea4ca6ea",
+      "theme": "dark",
+      "kind": "symbol",
+      "source": "master/dark.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "1024x988",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-symbol-dark.svg",
+      "file": "k12-symbol-dark.svg",
+      "format": ".svg",
+      "bytes": 1528,
+      "sha256": "4ee23e048bd8a40b8cfd556ec8f8b8508a2c92f44f5a42787ff951dd404e2fe6",
+      "theme": "dark",
+      "kind": "symbol",
+      "source": "master/dark.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "1024x988",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-symbol-light.png",
+      "file": "k12-symbol-light.png",
+      "format": ".png",
+      "bytes": 70309,
+      "sha256": "6cd5ac1ce015e7f0ed1dfad306321a8206825da13011bc2a9a515682da23f8ae",
+      "theme": "light",
+      "kind": "symbol",
+      "source": "master/primary-horizontal.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "1024x988",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-symbol-light.svg",
+      "file": "k12-symbol-light.svg",
+      "format": ".svg",
+      "bytes": 1528,
+      "sha256": "32c26667b2bb2d47e351c04d39696542e4ae6582d71bc705ea23d3b9bded7d81",
+      "theme": "light",
+      "kind": "symbol",
+      "source": "master/primary-horizontal.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "1024x988",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.png",
+      "file": "k12-wordmark-dark.png",
+      "format": ".png",
+      "bytes": 241456,
+      "sha256": "1e0666974e9861644ae10a95de668bc1f2a3f6e0be37a585ce2291ff1088176c",
+      "theme": "dark",
+      "kind": "wordmark",
+      "source": "master/dark.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.svg",
+      "file": "k12-wordmark-dark.svg",
+      "format": ".svg",
+      "bytes": 88873,
+      "sha256": "4963251a50c1b08657969ad0eb2f80e9d37460f097b05399579b02d031afcc40",
+      "theme": "dark",
+      "kind": "wordmark",
+      "source": "master/dark.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "original host-rendered Segoe UI 600 raster glyphs; symbol vectors retained",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.webp",
+      "file": "k12-wordmark-dark.webp",
+      "format": ".webp",
+      "bytes": 106022,
+      "sha256": "8779274db20e74d75262898832cba6aa41b7957f90dacc659ceb919c2fa7990a",
+      "theme": "dark",
+      "kind": "wordmark",
+      "source": "master/dark.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.png",
+      "file": "k12-wordmark-light.png",
+      "format": ".png",
+      "bytes": 237796,
+      "sha256": "ce0cbabf879383804c7a4e66711e652e093e0a0d954856b6371bab84e7673f4b",
+      "theme": "light",
+      "kind": "wordmark",
+      "source": "master/primary-horizontal.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.svg",
+      "file": "k12-wordmark-light.svg",
+      "format": ".svg",
+      "bytes": 90193,
+      "sha256": "2e688fb023e53dc1fb8375363c33d89e28cf18a341a068e989f4492f4c70c47e",
+      "theme": "light",
+      "kind": "wordmark",
+      "source": "master/primary-horizontal.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "original host-rendered Segoe UI 600 raster glyphs; symbol vectors retained",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "destination": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.webp",
+      "file": "k12-wordmark-light.webp",
+      "format": ".webp",
+      "bytes": 102852,
+      "sha256": "2bda43a09f5df2e0ccc7443f15759348a49ca53191dcfd9b85c43aa75b6b801d",
+      "theme": "light",
+      "kind": "wordmark",
+      "source": "master/primary-horizontal.svg",
+      "genuine_alpha": true,
+      "wordmark_representation": "derived directly from approved vector",
+      "dimensions": "4096x1059",
+      "notes": "No font file, geometry/color/stroke alteration, baked canvas or added effects."
+    },
+    {
+      "original": "application-icons/app-icon.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/app-icon.png",
+      "format": ".png",
+      "usage": "Intentional platform favicon/application icon container; unchanged. Header uses a separate transparent symbol.",
+      "sha256": "5135a8951687f3e55c4db6895a682e8f08be2bc1f6a8fc597788ca5d41b9adbd",
+      "classification": "unchanged approved export"
+    },
+    {
+      "original": "favicons/favicon-32.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
+      "format": ".png",
+      "usage": "Intentional platform favicon/application icon container; unchanged. Header uses a separate transparent symbol.",
+      "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9",
+      "classification": "unchanged approved export"
+    }
+  ],
+  "legacy_exports": [
     {
       "original": "master/dark.png",
       "destination": "Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png",
@@ -22,7 +184,7 @@
       "original": "application-icons/app-icon.png",
       "destination": "Truth-Guardian-Frontend/public/branding/app-icon.png",
       "format": ".png",
-      "usage": "Application and touch icon",
+      "usage": "Intentional platform favicon/application icon container; unchanged. Header uses a separate transparent symbol.",
       "sha256": "5135a8951687f3e55c4db6895a682e8f08be2bc1f6a8fc597788ca5d41b9adbd",
       "classification": "unchanged approved export"
     },
@@ -30,7 +192,7 @@
       "original": "favicons/favicon-32.png",
       "destination": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
       "format": ".png",
-      "usage": "32-pixel browser icon",
+      "usage": "Intentional platform favicon/application icon container; unchanged. Header uses a separate transparent symbol.",
       "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9",
       "classification": "unchanged approved export"
     },
@@ -43,6 +205,5 @@
       "classification": "unchanged approved export"
     }
   ],
-  "proprietary_fonts_distributed": false,
-  "original_master_changed": false
+  "legacy_export_note": "Previous files retained; dark full-canvas export no longer used by header/README. Intentional icon containers unchanged."
 }

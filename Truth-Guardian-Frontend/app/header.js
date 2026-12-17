@@ -7,7 +7,7 @@ export default function Header() {
   const home = usePathname() === "/";
   return (
     <header className="site-header">
-      <Link className="brand" href="/"><picture><source media="(max-width: 380px)" srcSet="/branding/app-icon.png" /><img src="/branding/primary-horizontal-dark.png" width="680" height="170" alt="Truth Guardian" fetchPriority="high" /></picture></Link>
+      <Link className="brand" href="/"><picture><source media="(max-width: 380px)" srcSet="/branding/k12-symbol-dark.svg" width="44" height="44" /><img src="/branding/k12-wordmark-dark.svg" width="4958" height="1283" alt="Truth Guardian" fetchPriority="high" /></picture></Link>
       {home ? (
         <button className="glass-button new-analysis" type="reset" form="analysis-form">New analysis</button>
       ) : (
