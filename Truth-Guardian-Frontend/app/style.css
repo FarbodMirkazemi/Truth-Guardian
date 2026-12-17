@@ -105,8 +105,9 @@ h3 { font-size: .95rem; }
   letter-spacing: -.025em;
   white-space: nowrap;
 }
-.brand img { display: block; width: clamp(200px, 24vw, 300px); height: auto; }
-@media (max-width: 380px) { .brand img { width: 48px; height: 48px; } }
+.brand picture { display: block; }
+.brand img { display: block; width: clamp(184px, 20vw, 220px); height: auto; object-fit: contain; }
+@media (max-width: 380px) { .brand img { width: 44px; height: 44px; } }
 .glass-button {
   display: inline-flex;
   justify-content: center;

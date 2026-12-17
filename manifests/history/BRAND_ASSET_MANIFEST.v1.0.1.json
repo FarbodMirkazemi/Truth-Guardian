@@ -1,0 +1,48 @@
+{
+  "identity": "S1/K12; 45-degree magnifier",
+  "package_sha256": "6708aa9682d6a4653c4996e1e059cebabcd9c39cdc9c170475005b3bbf3c5a24",
+  "files": [
+    {
+      "original": "master/dark.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png",
+      "format": ".png",
+      "usage": "Dark header; fixed approved wordmark",
+      "sha256": "d4f6d24ceb2a952e370702e3015a1ee2653cd73a7d0c267d884ec7dd474e6840",
+      "classification": "unchanged approved export"
+    },
+    {
+      "original": "master/primary-horizontal.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/primary-horizontal.png",
+      "format": ".png",
+      "usage": "Light documentation and social preview",
+      "sha256": "f0058caaeeb1858a8f89e046cc92d04b86e82b27165fc95e0c3e69e81a61df5e",
+      "classification": "unchanged approved export"
+    },
+    {
+      "original": "application-icons/app-icon.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/app-icon.png",
+      "format": ".png",
+      "usage": "Application and touch icon",
+      "sha256": "5135a8951687f3e55c4db6895a682e8f08be2bc1f6a8fc597788ca5d41b9adbd",
+      "classification": "unchanged approved export"
+    },
+    {
+      "original": "favicons/favicon-32.png",
+      "destination": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
+      "format": ".png",
+      "usage": "32-pixel browser icon",
+      "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9",
+      "classification": "unchanged approved export"
+    },
+    {
+      "original": "favicons/truth-guardian.ico",
+      "destination": "Truth-Guardian-Frontend/public/favicon.ico",
+      "format": ".ico",
+      "usage": "Multi-size favicon",
+      "sha256": "1736e1bef3ac7ce0170b77c9d73dd927a6f80508ceebd8abbfa54c8d54630eba",
+      "classification": "unchanged approved export"
+    }
+  ],
+  "proprietary_fonts_distributed": false,
+  "original_master_changed": false
+}

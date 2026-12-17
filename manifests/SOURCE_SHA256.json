@@ -1,4 +1,6 @@
 {
+  "version": "1.0.2-competition",
+  "status": "owner-approved release source",
   "files": [
     {
       "path": ".gitattributes",
@@ -27,8 +29,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 840,
-      "sha256": "0d2937bbcf69354ab174d337e7c05b7543dd82e756324a0e0964d323f904c8b6"
+      "bytes": 1232,
+      "sha256": "d2efdf3c56255607f1ce9c6e42525d3f429ab23e949f4b69e87924005b8e8f34"
     },
     {
       "path": "CITATION.cff",
@@ -92,8 +94,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9800,
-      "sha256": "a005d523c34b921c7faf66b017d5f2b5905bf032b43d4d2648ab20c6ffbc375f"
+      "bytes": 9900,
+      "sha256": "8172c7a030f16890a646fb6e1498c2b3a4e8eb83d605aa84bde655658f4a2d6c"
     },
     {
       "path": "RELEASE_ACCEPTANCE.md",
@@ -101,9 +103,19 @@
       "sha256": "077edbff2c6dae7647e06fc82b7d024bf6e140522268d2a24a70aa9658b56eb4"
     },
     {
+      "path": "RELEASE_ACCEPTANCE_v1.0.2.md",
+      "bytes": 1480,
+      "sha256": "d8c5ec58d1bd6480fff3beb2a561e768df458d56f4b54254275138a21ebcf11e"
+    },
+    {
       "path": "RELEASE_NOTES.md",
       "bytes": 2868,
       "sha256": "1fc09d2a25ea96e075b4bdc3fd1ea41fbe2f876890606e8d2e30218c95b7f23d"
+    },
+    {
+      "path": "RELEASE_NOTES_v1.0.2.md",
+      "bytes": 2819,
+      "sha256": "b79435610d4936dcc093170bb8548103015b4dd40d748cd7189fb6f29f795403"
     },
     {
       "path": "REPRODUCIBILITY.md",
@@ -187,8 +199,8 @@
     },
     {
       "path": "Truth-Guardian-Frontend/app/header.js",
-      "bytes": 723,
-      "sha256": "e29471ad393497f6d3cbcc85c7180389ece51b9d37f5590742f34876e1316163"
+      "bytes": 749,
+      "sha256": "55fb7d7468291ad85327e80d7e24112c2628101d50ce416363687a0f6706000e"
     },
     {
       "path": "Truth-Guardian-Frontend/app/icons.js",
@@ -198,7 +210,7 @@
     {
       "path": "Truth-Guardian-Frontend/app/layout.js",
       "bytes": 1633,
-      "sha256": "dcd76841598ef843db36a345ce502b0ef63ff4969886a6133235705cd2d6cf29"
+      "sha256": "16468bad7974d537031fda646a232e07161c64e631a72462d47d5644a2abef9b"
     },
     {
       "path": "Truth-Guardian-Frontend/app/page.js",
@@ -222,8 +234,8 @@
     },
     {
       "path": "Truth-Guardian-Frontend/app/style.css",
-      "bytes": 17495,
-      "sha256": "4f0c8a48b2d433c81ed1d610c62e6660dafeb7835247fbae8c67801baa9734cb"
+      "bytes": 17551,
+      "sha256": "02d5221bab2af412991d821a44666dfcd29ae5b0d0d382decbbf06d6115b52d5"
     },
     {
       "path": "Truth-Guardian-Frontend/app/workspace.js",
@@ -268,12 +280,12 @@
     {
       "path": "Truth-Guardian-Frontend/package-lock.json",
       "bytes": 31924,
-      "sha256": "936590da8651576922c70c272bd5cfa39c1e7dbcf44da5e866664d7ecc44cf62"
+      "sha256": "597525e8f149dfe212920d3c973f074c0f62fe4495101070faa27e4eaf77775c"
     },
     {
       "path": "Truth-Guardian-Frontend/package.json",
       "bytes": 437,
-      "sha256": "d252b2e09291da9f1f9816a94deff98c82f0d9a4bd73376e06a465d46f018f77"
+      "sha256": "9c23c854f0f2046dab5d7ca2d20862fcb5251443cbe1a5b294ffdf4104e78575"
     },
     {
       "path": "Truth-Guardian-Frontend/public/LICENSE",
@@ -289,6 +301,56 @@
       "path": "Truth-Guardian-Frontend/public/branding/favicon-32.png",
       "bytes": 1085,
       "sha256": "6ecf727cc869d9ca1c0d6f5bf1c13f5ca6a2d4c7c2f72effeae7cb6438bdacb9"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-symbol-dark.png",
+      "bytes": 72225,
+      "sha256": "88238757deb28eee83d49d628e069517a9ad15e0d9fae82f750a2c37ea4ca6ea"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-symbol-dark.svg",
+      "bytes": 1528,
+      "sha256": "4ee23e048bd8a40b8cfd556ec8f8b8508a2c92f44f5a42787ff951dd404e2fe6"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-symbol-light.png",
+      "bytes": 70309,
+      "sha256": "6cd5ac1ce015e7f0ed1dfad306321a8206825da13011bc2a9a515682da23f8ae"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-symbol-light.svg",
+      "bytes": 1528,
+      "sha256": "32c26667b2bb2d47e351c04d39696542e4ae6582d71bc705ea23d3b9bded7d81"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.png",
+      "bytes": 241456,
+      "sha256": "1e0666974e9861644ae10a95de668bc1f2a3f6e0be37a585ce2291ff1088176c"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.svg",
+      "bytes": 88873,
+      "sha256": "4963251a50c1b08657969ad0eb2f80e9d37460f097b05399579b02d031afcc40"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-dark.webp",
+      "bytes": 106022,
+      "sha256": "8779274db20e74d75262898832cba6aa41b7957f90dacc659ceb919c2fa7990a"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.png",
+      "bytes": 237796,
+      "sha256": "ce0cbabf879383804c7a4e66711e652e093e0a0d954856b6371bab84e7673f4b"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.svg",
+      "bytes": 90193,
+      "sha256": "2e688fb023e53dc1fb8375363c33d89e28cf18a341a068e989f4492f4c70c47e"
+    },
+    {
+      "path": "Truth-Guardian-Frontend/public/branding/k12-wordmark-light.webp",
+      "bytes": 102852,
+      "sha256": "2bda43a09f5df2e0ccc7443f15759348a49ca53191dcfd9b85c43aa75b6b801d"
     },
     {
       "path": "Truth-Guardian-Frontend/public/branding/primary-horizontal-dark.png",
@@ -342,8 +404,8 @@
     },
     {
       "path": "VERSION.json",
-      "bytes": 192,
-      "sha256": "53426bcb929e9ea72e7afbcdc557869bff60192252bfa9da7161f60588a21751"
+      "bytes": 187,
+      "sha256": "f318e2ab91931f8431425a95d054f3d8d3c694f1885386dae595584535812d24"
     },
     {
       "path": "assets/branding/BRAND_IDENTITY_GUIDELINES.md",
@@ -757,8 +819,8 @@
     },
     {
       "path": "manifests/BRAND_ASSET_MANIFEST.json",
-      "bytes": 2012,
-      "sha256": "50a3e14ed024a7eecd8eb5eed41e93909989da93f8655fa71055dba666a65911"
+      "bytes": 9226,
+      "sha256": "bc604663cdf612fda598ea2449e4396c4c0e88065f314885c046c4c17b9b2a01"
     },
     {
       "path": "manifests/RUNTIME_RESOURCE_CLASSIFICATION.json",
@@ -769,6 +831,16 @@
       "path": "manifests/SCIENTIFIC_PUBLICATION_DERIVATIVES.json",
       "bytes": 1741,
       "sha256": "0e6281fd551d41b2246f012c5eb279ac4862ea43e56281003b1be5c0a96c53a2"
+    },
+    {
+      "path": "manifests/history/BRAND_ASSET_MANIFEST.v1.0.1.json",
+      "bytes": 2012,
+      "sha256": "50a3e14ed024a7eecd8eb5eed41e93909989da93f8655fa71055dba666a65911"
+    },
+    {
+      "path": "manifests/history/SOURCE_SHA256.v1.0.1.json",
+      "bytes": 93476,
+      "sha256": "e6d602430b69357ce69c13599938c180f51c8f88504ba3a6aefdfa290a7e0cbf"
     },
     {
       "path": "release_tools/assets.py",
